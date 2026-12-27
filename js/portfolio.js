@@ -3,7 +3,7 @@
  * Warm Obsidian Dark (default) / Light theme toggle, and Flag Language Dropdown.
  */
 (function () {
-  const THEME_KEY = "portfolio_theme_v2";
+  const THEME_KEY = "portfolio_theme_v3";
   let activeFilter = "all";
   let identityTimer = null;
   let identityIndex = 0;
@@ -28,23 +28,26 @@
       .replace(/"/g, "&quot;");
   }
 
-  function getSavedTheme() {
+  function getInitialTheme() {
     try {
       const saved = localStorage.getItem(THEME_KEY);
       if (saved === "light" || saved === "dark") return saved;
     } catch (_) {
       // Ignore storage restrictions
     }
-    return "dark";
+    const hour = new Date().getHours();
+    return hour >= 6 && hour < 18 ? "light" : "dark";
   }
 
-  function applyTheme(theme) {
+  function applyTheme(theme, persist) {
     const resolved = theme === "light" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", resolved);
-    try {
-      localStorage.setItem(THEME_KEY, resolved);
-    } catch (_) {
-      // Ignore storage restrictions
+    if (persist) {
+      try {
+        localStorage.setItem(THEME_KEY, resolved);
+      } catch (_) {
+        // Ignore storage restrictions
+      }
     }
     updateThemeIcon();
   }
@@ -493,7 +496,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     const i18n = window.PortfolioI18n;
-    applyTheme(getSavedTheme());
+    applyTheme(getInitialTheme(), false);
     i18n.applyStaticTranslations();
     renderAll(i18n.getLocaleData());
     initLanguageDropdown();
@@ -503,7 +506,7 @@
     if (themeBtn) {
       themeBtn.addEventListener("click", () => {
         const current = document.documentElement.getAttribute("data-theme") || "dark";
-        applyTheme(current === "dark" ? "light" : "dark");
+        applyTheme(current === "dark" ? "light" : "dark", true);
       });
     }
 

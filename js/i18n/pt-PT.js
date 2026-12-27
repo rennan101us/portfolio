@@ -17,13 +17,12 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
   hero: {
     identityPrefix: "Eu sou",
     identities: ["Game Designer", "Full-Stack Dev", "AI Engineer", "Investigador", "Líder Técnico"],
-    bio: "Doutor em Psicologia Cognitiva (grau reconhecido em Portugal pela DGES — EQF 8) e Mestre em Design e Desenvolvimento de Jogos Digitais pela UBI (Covilhã, Portugal). Mais de 7 anos a liderar equipas multidisciplinares na conceção de jogos premiados, gamificação, aplicações web full-stack, ferramentas com IA generativa e soluções de Realidade Virtual e Realidade Aumentada.",
+    bio: "Sou Game Designer, Engenheiro de Software Full-Stack e Doutor em Psicologia Cognitiva (grau reconhecido em Portugal pela DGES). Há mais de 10 anos que uno design de jogos, engenharia de software, IA aplicada e investigação comportamental para criar produtos digitais envolventes — de jogos premiados e aplicações em Realidade Virtual e Aumentada a plataformas web escaláveis.",
     availability: "Recife, Brasil · Disponível para relocalização para Portugal (Tech Visa / D3) ou Remoto UE",
-    ctaProjects: "Explorar projetos",
     ctaCv: "Descarregar CV (PDF)",
     cvHref: "assets/docs/CV_Rennan_Raffaele_PT_Tech_ATS.pdf",
     metrics: [
-      { value: "7+ anos", label: "Game Design, Engenharia & Liderança" },
+      { value: "10+ anos", label: "Game Design, Engenharia & Liderança" },
       { value: "20+", label: "Projetos entregues (Combogó UNICAP)" },
       { value: "50.000+", label: "Utilizadores alcançados (Quark)" },
       { value: "2", label: "Registos de software no INPI" }
@@ -66,7 +65,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
           rows: [
             { label: "Versionamento", value: "Git, GitHub, GitLab" },
             { label: "IDEs", value: "VS Code, Android Studio, Xcode" },
-            { label: "Prototipagem & Design IA", value: "Lovable, Google Stitch, Muse, Figcraft, Photocraft, Vectorcraft" }
+            { label: "Prototipagem, Cloud & Design IA", value: "Back4App, Lovable, Google Stitch, Muse, Figcraft, Photocraft, Vectorcraft" }
           ]
         },
         {
@@ -107,7 +106,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         },
         {
           title: "Investigação, Publicações & Docência",
-          meta: "Springer LNCS · Lattes · CiênciaVitae",
+          meta: "Springer LNCS · UNICAP",
           entries: [
             {
               title: "Professor Assistente I & Investigador",
@@ -127,11 +126,6 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
               org: "Campus Party Nordeste · EDUCA-PE Game Jam",
               desc: "Orador na Campus Party Nordeste/Recife e membro do júri na EDUCA-PE Game Jam."
             }
-          ],
-          links: [
-            { label: "Currículo Lattes (CNPq)", url: "https://busca-cv-lattes.cnpq.br/curriculo/1916664448861686" },
-            { label: "CiênciaVitae (Portugal)", url: "https://www.cienciavitae.pt/portal/FE10-4A74-6F1F" },
-            { label: "ORCID", url: "https://orcid.org/0000-0001-9366-5877" }
           ]
         },
         {
@@ -188,16 +182,16 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         { name: "C++", level: 82 },
         { name: "JavaScript", level: 90 },
         { name: "TypeScript", level: 86 },
-        { name: "HTML5", level: 95 },
-        { name: "CSS3", level: 92 },
         { name: "Swift", level: 82 },
         { name: "Lua", level: 82 },
         { name: "Python", level: 80 }
       ]
     },
     {
-      title: "Frameworks, Backend & Cloud",
+      title: "Web, Mobile, Backend & Dados",
       skills: [
+        { name: "HTML5", level: 95 },
+        { name: "CSS3", level: 92 },
         { name: "Tailwind CSS", level: 92 },
         { name: "React", level: 88 },
         { name: "SwiftUI", level: 82 },
@@ -207,21 +201,19 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         { name: "Supabase", level: 86 },
         { name: "AWS Services", level: 82 },
         { name: "SQLite", level: 85 },
-        { name: "MongoDB", level: 82 },
-        { name: "Back4App", level: 82 }
+        { name: "MongoDB", level: 82 }
       ]
     },
     {
       title: "IA Generativa & Design UI/UX",
       skills: [
-        { name: "AI Agents & Prompt / Context Engineering", level: 95 },
+        { name: "AI Agents & Context Engineering", level: 95 },
         { name: "Claude Code, OpenAI (Codex, Dots), Antigravity & Cursor", level: 95 },
         { name: "RAG & APIs LLM (Google AI Studio / OpenAI)", level: 92 },
         { name: "Otimização de Tokens", level: 90 },
         { name: "Figma (UI/UX & Prototipagem)", level: 92 },
         { name: "Adobe Photoshop", level: 90 },
-        { name: "Adobe Illustrator", level: 88 },
-        { name: "Procreate", level: 90 }
+        { name: "Adobe Illustrator", level: 88 }
       ]
     }
   ],
@@ -296,11 +288,11 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       role: "Programador Full-Stack & Ilustrador",
       highlight: "IA Generativa · RAG",
       summary: "Assistente web educacional com RAG e Google AI Studio API para apoiar estudantes no desenvolvimento de jogos em Unity e C#.",
-      stack: ["JavaScript", "RAG", "Google AI Studio / Gemini API", "SVG", "Procreate"],
+      stack: ["JavaScript", "RAG", "Google AI Studio / Gemini API", "SVG"],
       methodology: ["Prompt & Context Engineering", "Otimização de Tokens"],
       highlights: [
         "Integração de RAG focado em documentação técnica e APIs da Unity.",
-        "Ilustração autoral da mascote no Procreate com vetorização em SVG.",
+        "Ilustração autoral da mascote vetorizada em SVG.",
         "Aplicação web leve e responsiva concebida de ponta a ponta."
       ],
       cover: "assets/img/projects/comboboy-chat.png",
