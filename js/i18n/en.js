@@ -58,8 +58,8 @@ window.PORTFOLIO_LOCALES["en"] = {
         {
           title: "Methodologies",
           rows: [
-            { label: "Agile Delivery", value: "Scrum, Kanban & SMART Goals" },
-            { label: "Product & UX", value: "User-Centered Design & Usability Validation" },
+            { label: "Agile Delivery", value: "Scrum & Kanban" },
+            { label: "Planning", value: "SMART Goals" },
             { label: "Games & Learning", value: "Continuous Playtesting & Game-Based Learning" }
           ]
         },
@@ -171,9 +171,9 @@ window.PORTFOLIO_LOCALES["en"] = {
     {
       title: "Game Design & Game Engines",
       skills: [
-        { name: "Game Design", level: 95 },
-        { name: "Level Design", level: 92 },
+        { name: "Game Design", level: 100 },
         { name: "Gamification", level: 95 },
+        { name: "Level Design", level: 92 },
         { name: "Unity (2D/3D, Virtual Reality & Augmented Reality)", level: 95 },
         { name: "Godot", level: 80 },
         { name: "Unreal Engine", level: 75 }
@@ -182,11 +182,11 @@ window.PORTFOLIO_LOCALES["en"] = {
     {
       title: "Programming Languages",
       skills: [
-        { name: "C#", level: 92 },
-        { name: "C", level: 90 },
-        { name: "C++", level: 82 },
+        { name: "C#", level: 100 },
+        { name: "C", level: 92 },
         { name: "JavaScript", level: 90 },
         { name: "TypeScript", level: 86 },
+        { name: "C++", level: 82 },
         { name: "Swift", level: 82 },
         { name: "Lua", level: 82 },
         { name: "Python", level: 80 }
@@ -195,42 +195,41 @@ window.PORTFOLIO_LOCALES["en"] = {
     {
       title: "Web, Mobile, Backend & Data",
       skills: [
+        { name: "Google Firebase & Firestore", level: 100 },
         { name: "HTML5", level: 95 },
         { name: "CSS3", level: 92 },
         { name: "Tailwind CSS", level: 92 },
         { name: "React", level: 88 },
+        { name: "Supabase", level: 88 },
+        { name: "SQLite", level: 86 },
+        { name: "AWS Services", level: 82 },
+        { name: "MongoDB", level: 82 },
         { name: "SwiftUI", level: 82 },
         { name: "Flutter", level: 80 },
-        { name: "Electron", level: 80 },
-        { name: "Firebase & Firestore", level: 88 },
-        { name: "Supabase", level: 86 },
-        { name: "AWS Services", level: 82 },
-        { name: "SQLite", level: 85 },
-        { name: "MongoDB", level: 82 }
+        { name: "Electron", level: 80 }
       ]
     },
     {
       title: "Generative AI & AI Engineering",
       skills: [
-        { name: "AI Agents & Context Engineering", level: 95 },
-        { name: "Custom Agent Skills & Rules", level: 95 },
-        { name: "RAG & LLM APIs (Google AI Studio / OpenAI)", level: 92 },
-        { name: "Chatbots & Conversational Assistants", level: 92 },
-        { name: "AI Security & Guardrails", level: 90 },
-        { name: "Token Optimization", level: 90 },
-        { name: "Claude Code, OpenAI (Codex, Dots), Antigravity & Cursor", level: 95 }
+        { name: "RAG & LLM APIs (Google AI Studio / OpenAI)", level: 100 },
+        { name: "Token Optimization", level: 100 },
+        { name: "AI Agents, Skills & Rules", level: 95 },
+        { name: "Chatbots & Conversational Assistants", level: 95 },
+        { name: "Claude Code, OpenAI (Codex, Dots), Antigravity & Cursor", level: 95 },
+        { name: "AI Security & Guardrails", level: 92 }
       ]
     },
     {
       title: "UI/UX & Product Design",
       skills: [
-        { name: "Figma (UI/UX & Prototyping)", level: 92 },
-        { name: "Design Thinking", level: 92 },
-        { name: "Usability Heuristics", level: 94 },
+        { name: "Design Thinking", level: 100 },
+        { name: "Usability Heuristics", level: 100 },
+        { name: "Usability Testing & Validation", level: 100 },
+        { name: "Figma (UI/UX & Prototyping)", level: 94 },
+        { name: "User Research (UX Research)", level: 94 },
         { name: "Design Best Practices & Visual Systems", level: 92 },
         { name: "Accessibility (WCAG)", level: 90 },
-        { name: "User Research (UX Research)", level: 92 },
-        { name: "Usability Testing & Validation", level: 92 },
         { name: "Adobe Photoshop & Adobe Illustrator", level: 89 }
       ]
     }

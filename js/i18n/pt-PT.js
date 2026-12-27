@@ -58,8 +58,8 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         {
           title: "Metodologias",
           rows: [
-            { label: "Gestão Ágil", value: "Scrum, Kanban & Metas SMART" },
-            { label: "Produto & UX", value: "Design Centrado no Utilizador & Validação de Usabilidade" },
+            { label: "Gestão Ágil", value: "Scrum & Kanban" },
+            { label: "Planeamento", value: "Metas SMART" },
             { label: "Jogos & Ensino", value: "Playtesting Contínuo & Aprendizagem Baseada em Jogos" }
           ]
         },
@@ -171,9 +171,9 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
     {
       title: "Game Design & Motores de Jogo",
       skills: [
-        { name: "Game Design", level: 95 },
-        { name: "Level Design", level: 92 },
+        { name: "Game Design", level: 100 },
         { name: "Gamificação", level: 95 },
+        { name: "Level Design", level: 92 },
         { name: "Unity (2D/3D, Realidade Virtual e Realidade Aumentada)", level: 95 },
         { name: "Godot", level: 80 },
         { name: "Unreal Engine", level: 75 }
@@ -182,11 +182,11 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
     {
       title: "Linguagens de Programação",
       skills: [
-        { name: "C#", level: 92 },
-        { name: "C", level: 90 },
-        { name: "C++", level: 82 },
+        { name: "C#", level: 100 },
+        { name: "C", level: 92 },
         { name: "JavaScript", level: 90 },
         { name: "TypeScript", level: 86 },
+        { name: "C++", level: 82 },
         { name: "Swift", level: 82 },
         { name: "Lua", level: 82 },
         { name: "Python", level: 80 }
@@ -195,42 +195,41 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
     {
       title: "Web, Mobile, Backend & Dados",
       skills: [
+        { name: "Google Firebase & Firestore", level: 100 },
         { name: "HTML5", level: 95 },
         { name: "CSS3", level: 92 },
         { name: "Tailwind CSS", level: 92 },
         { name: "React", level: 88 },
+        { name: "Supabase", level: 88 },
+        { name: "SQLite", level: 86 },
+        { name: "AWS Services", level: 82 },
+        { name: "MongoDB", level: 82 },
         { name: "SwiftUI", level: 82 },
         { name: "Flutter", level: 80 },
-        { name: "Electron", level: 80 },
-        { name: "Firebase & Firestore", level: 88 },
-        { name: "Supabase", level: 86 },
-        { name: "AWS Services", level: 82 },
-        { name: "SQLite", level: 85 },
-        { name: "MongoDB", level: 82 }
+        { name: "Electron", level: 80 }
       ]
     },
     {
       title: "IA Generativa & AI Engineering",
       skills: [
-        { name: "AI Agents & Context Engineering", level: 95 },
-        { name: "Criação de Skills & Regras para Agentes", level: 95 },
-        { name: "RAG & APIs LLM (Google AI Studio / OpenAI)", level: 92 },
-        { name: "Chatbots & Assistentes Conversacionais", level: 92 },
-        { name: "Segurança em IA & Guardrails", level: 90 },
-        { name: "Otimização de Tokens", level: 90 },
-        { name: "Claude Code, OpenAI (Codex, Dots), Antigravity & Cursor", level: 95 }
+        { name: "RAG & APIs LLM (Google AI Studio / OpenAI)", level: 100 },
+        { name: "Otimização de Tokens", level: 100 },
+        { name: "AI Agents, Skills & Regras", level: 95 },
+        { name: "Chatbots & Assistentes Conversacionais", level: 95 },
+        { name: "Claude Code, OpenAI (Codex, Dots), Antigravity & Cursor", level: 95 },
+        { name: "Segurança em IA & Guardrails", level: 92 }
       ]
     },
     {
       title: "Design UI/UX & Produto",
       skills: [
-        { name: "Figma (UI/UX & Prototipagem)", level: 92 },
-        { name: "Design Thinking", level: 92 },
-        { name: "Heurísticas de Usabilidade", level: 94 },
+        { name: "Design Thinking", level: 100 },
+        { name: "Heurísticas de Usabilidade", level: 100 },
+        { name: "Testes de Usabilidade & Validação", level: 100 },
+        { name: "Figma (UI/UX & Prototipagem)", level: 94 },
+        { name: "Pesquisa com Utilizadores (UX Research)", level: 94 },
         { name: "Boas Práticas de Design & Sistemas Visuais", level: 92 },
         { name: "Acessibilidade (WCAG)", level: 90 },
-        { name: "Pesquisa com Utilizadores (UX Research)", level: 92 },
-        { name: "Testes de Usabilidade & Validação", level: 92 },
         { name: "Adobe Photoshop & Adobe Illustrator", level: 89 }
       ]
     }
@@ -241,7 +240,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       year: "2026",
       title: "Takuna",
       categories: ["fullstack", "games"],
-      role: "Programador Full-Stack & Game Designer",
+      role: "Desenvolvedor Full-Stack & Game Designer",
       highlight: "Aplicação Web · Ensino de Lua",
       summary: "Plataforma web para ensino da linguagem de programação Lua através de um cozy RPG interativo.",
       stack: ["Web Full-Stack", "Lua", "JavaScript", "HTML5", "CSS3"],
@@ -279,7 +278,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       year: "2026",
       title: "Code Leveler",
       categories: ["fullstack", "games"],
-      role: "Programador Full-Stack & Game Designer",
+      role: "Desenvolvedor Full-Stack & Game Designer",
       highlight: "EdTech · C & C# para Unity",
       summary: "Plataforma web gamificada para ensino prático de C e C# orientado à Unity Engine, com desafios táticos em formato RPG.",
       stack: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript", "C", "C#", "Unity"],
@@ -303,7 +302,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       year: "2026",
       title: "ComboBoy Researcher",
       categories: ["fullstack"],
-      role: "Programador Full-Stack & Ilustrador",
+      role: "Desenvolvedor Full-Stack & Ilustrador",
       highlight: "IA Generativa · RAG",
       summary: "Assistente web educacional com RAG e Google AI Studio API para apoiar estudantes no desenvolvimento de jogos em Unity e C#.",
       stack: ["JavaScript", "RAG", "Google AI Studio / Gemini API", "SVG"],
@@ -368,7 +367,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       year: "2026",
       title: "Jogos Digitais (UNICAP)",
       categories: ["fullstack"],
-      role: "Programador Full-Stack (ponta a ponta)",
+      role: "Desenvolvedor Full-Stack (ponta a ponta)",
       highlight: "Web · Institucional",
       summary: "Conceção, desenvolvimento e publicação do site institucional do curso de Jogos Digitais da Universidade Católica de Pernambuco.",
       stack: ["HTML5", "CSS3", "JavaScript", "Vercel"],
@@ -386,7 +385,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       year: "2026",
       title: "Combogó (UNICAP)",
       categories: ["fullstack"],
-      role: "Programador Full-Stack (ponta a ponta)",
+      role: "Desenvolvedor Full-Stack (ponta a ponta)",
       highlight: "Web · Agência de Extensão",
       summary: "Conceção, desenvolvimento e publicação do site institucional do projeto de extensão Combogó UNICAP, Agência de Soluções Interativas.",
       stack: ["HTML5", "CSS3", "JavaScript", "Vercel"],
@@ -404,7 +403,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       year: "2026",
       title: "Cooperativa",
       categories: ["fullstack", "product"],
-      role: "Programador Front-End",
+      role: "Desenvolvedor Front-End",
       highlight: "Aplicação Web · Mobilidade",
       summary: "Aplicação web (template) para gestão de boleias e coordenação de mobilidade partilhada.",
       stack: ["HTML5", "CSS3", "JavaScript", "Vercel"],
@@ -422,7 +421,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       year: "2025",
       title: "NxN_launcher",
       categories: ["fullstack", "product"],
-      role: "Programador Front-End & Designer",
+      role: "Desenvolvedor Front-End & Designer",
       highlight: "Open-Source · macOS & iOS",
       summary: "Interface gráfica nativa em SwiftUI para macOS Apple Silicon e iOS, desacoplada do runtime C++ do projeto nxnative.",
       stack: ["Swift", "SwiftUI", "Xcode", "Apple Silicon"],
