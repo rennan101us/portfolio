@@ -1,0 +1,16 @@
+.DS_Store
+~$*.docx
+Curriculo Atualizado/
+Second_Brain/
+docs/
+node_modules/
+.vercel/
+css/glass.css
+css/components.css
+css/layout.css
+css/modal.css
+css/tokens.css
+js/glass-effects.js
+js/data.js
+assets/docs/curriculo-dr-rennan-raffaele.docx
+assets/docs/curriculo-dr-rennan-raffaele.pdf

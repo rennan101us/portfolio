@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rennan Raffaele, PhD — Software Engineer | Full-Stack, AI & Unity/XR</title>
+  <meta name="description" content="Portfolio of Rennan Cavalcante Raffaele, PhD: Full-Stack Software Engineer, AI Engineering, Unity/XR, and Technical Leadership.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Rennan Raffaele, PhD</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#stack" data-i18n="nav.stack">Stack &amp; Methods</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switcher" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn" data-lang-btn="pt-BR">PT-BR</button>
+        <button type="button" class="lang-btn" data-lang-btn="pt-PT">PT-PT</button>
+        <button type="button" class="lang-btn" data-lang-btn="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="hero-kicker" data-i18n="hero.role">Software Engineer — Full-Stack, AI Engineering &amp; Unity / XR</p>
+            <h1 class="hero-name">Rennan Cavalcante Raffaele, PhD</h1>
+            <p class="hero-bio" data-i18n="hero.bio"></p>
+            <p class="hero-availability" data-i18n="hero.availability"></p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Explore projects</a>
+              <a id="heroCvLink" href="assets/docs/CV_Rennan_Raffaele_EN_Tech_ATS.docx" download class="btn" data-i18n="hero.ctaCv">Download Resume</a>
+              <a href="https://github.com/rennan101us" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+              <a href="https://www.linkedin.com/in/rennan-raffaele-6aa85b52" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn</a>
+            </div>
+          </div>
+          <img src="assets/img/avatar/rennan.jpeg" alt="Rennan Cavalcante Raffaele, PhD" class="hero-portrait">
+        </div>
+        <div id="heroMetrics" class="metrics-bar"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="sections.projects.title">Selected Projects</h2>
+          <p class="section-subtitle" data-i18n="sections.projects.subtitle"></p>
+        </div>
+        <div id="filterTabs" class="filter-tabs" role="tablist"></div>
+        <div id="projectsGrid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="sections.experience.title">Experience &amp; Education</h2>
+          <p class="section-subtitle" data-i18n="sections.experience.subtitle"></p>
+        </div>
+        <div class="two-col">
+          <div>
+            <h3 class="col-heading" data-i18n="sections.experience.workTitle">Professional Experience</h3>
+            <div id="experienceList" class="entry-list"></div>
+          </div>
+          <div>
+            <h3 class="col-heading" data-i18n="sections.experience.eduTitle">Education &amp; Recognition</h3>
+            <div id="educationList" class="entry-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="sections.stack.title">Technical Stack &amp; Methodologies</h2>
+          <p class="section-subtitle" data-i18n="sections.stack.subtitle"></p>
+        </div>
+        <div id="stackTable" class="stack-table"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title" data-i18n="sections.contact.title">Contact &amp; Resumes</h2>
+          <p class="section-subtitle" data-i18n="sections.contact.subtitle"></p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:rennancrpt@gmail.com" class="btn btn-primary">rennancrpt@gmail.com</a>
+          <a href="https://wa.me/5581997318982" target="_blank" rel="noopener noreferrer" class="btn">WhatsApp</a>
+          <a href="https://www.linkedin.com/in/rennan-raffaele-6aa85b52" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn</a>
+          <a href="https://github.com/rennan101us" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+          <a href="https://orcid.org/0000-0001-9366-5877" target="_blank" rel="noopener noreferrer" class="btn">ORCID</a>
+          <a href="assets/docs/CV_Rennan_Raffaele_EN_Tech_ATS.docx" download class="btn" data-i18n="sections.contact.cvEn">Resume in English (.docx)</a>
+          <a href="assets/docs/CV_Rennan_Raffaele_PT_Tech_ATS.docx" download class="btn" data-i18n="sections.contact.cvPt">Resume in Portuguese (.docx)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer.copyright">© 2026 Rennan Cavalcante Raffaele, PhD.</span>
+      <span class="spec-mono">PT-BR · PT-PT · EN</span>
+    </div>
+  </footer>
+
+  <div id="projectModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="modal-panel" id="modalBody"></div>
+  </div>
+
+  <script src="js/i18n/pt-BR.js"></script>
+  <script src="js/i18n/pt-PT.js"></script>
+  <script src="js/i18n/en.js"></script>
+  <script src="js/i18n/index.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>
