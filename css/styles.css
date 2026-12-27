@@ -817,6 +817,138 @@ img {
   margin-top: 2px;
 }
 
+/* Academic, Research & Extension Accordion */
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.accordion-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color 140ms ease;
+}
+
+.accordion-item[open] {
+  border-color: var(--border-strong);
+}
+
+.accordion-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 22px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.accordion-summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-summary:hover {
+  background: var(--surface-elevated);
+}
+
+.accordion-heading {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.accordion-meta {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent-text);
+  margin-left: auto;
+  margin-right: 10px;
+}
+
+.accordion-chevron {
+  width: 16px;
+  height: 16px;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+  transition: transform 180ms ease, color 140ms ease;
+}
+
+.accordion-item[open] .accordion-chevron {
+  transform: rotate(180deg);
+  color: var(--accent-text);
+}
+
+.accordion-content {
+  padding: 0 22px 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.academic-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 16px;
+}
+
+.academic-entry {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.academic-entry:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.academic-entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 3px;
+}
+
+.academic-entry-title {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.academic-entry-period {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent-text);
+  white-space: nowrap;
+}
+
+.academic-entry-org {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+
+.academic-entry-desc {
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+}
+
+.academic-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 4px;
+}
+
 /* Contact Form & Direct Channels */
 .contact-layout {
   display: grid;

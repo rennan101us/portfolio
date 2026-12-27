@@ -78,6 +78,82 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
         }
       ]
     },
+    academic: {
+      title: "Perfil Acadêmico, Pesquisa & Extensão",
+      panels: [
+        {
+          title: "Formação Acadêmica & Reconhecimento",
+          meta: "PhD EQF 8 · DGES Portugal",
+          entries: [
+            {
+              title: "Doutorado em Psicologia Cognitiva (EQF 8)",
+              period: "2019 – 2023",
+              org: "Universidade Federal de Pernambuco (UFPE), Brasil",
+              desc: "Tese sobre processos criativos em narrativas interativas. Bolsista CNPq. Grau reconhecido em Portugal pela DGES (Reg. nº 120250024188, 2025)."
+            },
+            {
+              title: "Mestrado em Design e Desenvolvimento de Jogos Digitais (EQF 7)",
+              period: "2015 – 2017",
+              org: "Universidade da Beira Interior (UBI), Covilhã, Portugal",
+              desc: "Classificação: 16 valores. Dissertação sobre Interfaces Imersivas de Realidade Virtual em jogos em primeira pessoa."
+            },
+            {
+              title: "Graduação Tecnológica em Jogos Digitais (EQF 6)",
+              period: "2013 – 2015",
+              org: "Universidade Católica de Pernambuco (UNICAP), Brasil",
+              desc: "Bolsista de Iniciação Científica (PIBIC/FACEPE)."
+            }
+          ]
+        },
+        {
+          title: "Pesquisa, Publicações & Docência",
+          meta: "Springer LNCS · Lattes · CiênciaVitae",
+          entries: [
+            {
+              title: "Professor Assistente I & Pesquisador",
+              period: "08/2019 – Atual",
+              org: "Universidade Católica de Pernambuco (UNICAP) · Ciência da Computação, Jogos Digitais e Sistemas para Internet",
+              desc: "Docência em Game Design, Level Design, Engenharia de Software, Programação para Jogos 2D/3D (C, C#, Unity), Programação Web e Design de Interação. Membro do Núcleo Docente Estruturante (NDE)."
+            },
+            {
+              title: "Publicações Científicas (Springer LNCS)",
+              period: "Pesquisa",
+              org: "Lecture Notes in Computer Science (Springer)",
+              desc: "Artigos científicos publicados sobre jogos sérios, gamificação e ensino (Doctor Who: Legacy; Digital Game for Teaching and Learning; A Novel Serious Game for Supply Chains)."
+            },
+            {
+              title: "Palestras & Eventos Tecnológicos",
+              period: "Comunidade",
+              org: "Campus Party Nordeste · EDUCA-PE Game Jam",
+              desc: "Palestrante na Campus Party Nordeste/Recife e jurado na EDUCA-PE Game Jam."
+            }
+          ],
+          links: [
+            { label: "Currículo Lattes (CNPq)", url: "https://busca-cv-lattes.cnpq.br/curriculo/1916664448861686" },
+            { label: "CiênciaVitae (Portugal)", url: "https://www.cienciavitae.pt/portal/FE10-4A74-6F1F" },
+            { label: "ORCID", url: "https://orcid.org/0000-0001-9366-5877" }
+          ]
+        },
+        {
+          title: "Projetos de Extensão & Transferência Tecnológica",
+          meta: "20+ Entregas · 2 Registros INPI",
+          entries: [
+            {
+              title: "Coordenador Geral & Líder Técnico — Combogó UNICAP",
+              period: "08/2020 – Atual",
+              org: "Agência de Soluções Interativas · UNICAP",
+              desc: "Liderança de equipes multidisciplinares na entrega de mais de 20 projetos de jogos sérios, Realidade Virtual e Aumentada, fotogrametria 3D e software gamificado para Prefeitura do Recife, SEBRAE, Hospital de Câncer de Pernambuco (HCP), Fundo Brasil e ONGs."
+            },
+            {
+              title: "Captação de Bolsas & Propriedade Intelectual",
+              period: "P&D Aplicada",
+              org: "PIBIC / FACEPE · INPI",
+              desc: "Gestão contínua de bolsas científicas e de inovação, resultando em dois softwares Windows registrados no INPI: Fonoli (alfabetização infantil, Reg. 512026002308-4) e GameFisio (reabilitação em Realidade Aumentada, Reg. 512026002383-1)."
+            }
+          ]
+        }
+      ]
+    },
     contact: {
       title: "Contato",
       formTitle: "Enviar mensagem",

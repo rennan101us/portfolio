@@ -429,12 +429,63 @@
       .join("");
   }
 
+  function renderAcademicAccordion(data) {
+    const container = document.getElementById("academicAccordion");
+    const panels = data.sections && data.sections.academic && data.sections.academic.panels;
+    if (!container || !Array.isArray(panels)) return;
+
+    container.innerHTML = panels
+      .map(
+        (panel) => `
+        <details class="accordion-item">
+          <summary class="accordion-summary">
+            <span class="accordion-heading">${escapeHtml(panel.title)}</span>
+            ${panel.meta ? `<span class="accordion-meta">${escapeHtml(panel.meta)}</span>` : ""}
+            <svg class="accordion-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06z" clip-rule="evenodd"/>
+            </svg>
+          </summary>
+          <div class="accordion-content">
+            <ul class="academic-list">
+              ${panel.entries
+                .map(
+                  (entry) => `
+                  <li class="academic-entry">
+                    <div class="academic-entry-head">
+                      <span class="academic-entry-title">${escapeHtml(entry.title)}</span>
+                      ${entry.period ? `<span class="academic-entry-period">${escapeHtml(entry.period)}</span>` : ""}
+                    </div>
+                    ${entry.org ? `<div class="academic-entry-org">${escapeHtml(entry.org)}</div>` : ""}
+                    <p class="academic-entry-desc">${escapeHtml(entry.desc)}</p>
+                  </li>
+                `
+                )
+                .join("")}
+            </ul>
+            ${
+              panel.links && panel.links.length > 0
+                ? `<div class="academic-links">${panel.links
+                    .map(
+                      (l) =>
+                        `<a class="btn" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.label)}</a>`
+                    )
+                    .join("")}</div>`
+                : ""
+            }
+          </div>
+        </details>
+      `
+      )
+      .join("");
+  }
+
   function renderAll(data) {
     renderMetrics(data);
     renderFilterTabs(data);
     renderProjects(data);
     renderSkills(data);
     renderMetaCards(data);
+    renderAcademicAccordion(data);
     startIdentityRotator(data);
     updateThemeIcon();
     updateLanguageDropdownUI();

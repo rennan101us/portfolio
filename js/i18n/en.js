@@ -78,6 +78,82 @@ window.PORTFOLIO_LOCALES["en"] = {
         }
       ]
     },
+    academic: {
+      title: "Academic Profile, Research & Extension",
+      panels: [
+        {
+          title: "Academic Degrees & Recognition",
+          meta: "PhD EQF 8 · DGES Portugal",
+          entries: [
+            {
+              title: "PhD in Cognitive Psychology (EQF 8)",
+              period: "2019 – 2023",
+              org: "Universidade Federal de Pernambuco (UFPE), Brazil",
+              desc: "Doctoral thesis on creative processes in interactive drama. CNPq Fellow. Officially recognized in Portugal by DGES (Reg. 120250024188, 2025)."
+            },
+            {
+              title: "MSc in Digital Games Design and Development (EQF 7)",
+              period: "2015 – 2017",
+              org: "Universidade da Beira Interior (UBI), Covilhã, Portugal",
+              desc: "Grade: 16/20. Thesis on Virtual Reality Immersive User Interfaces for First-Person Games."
+            },
+            {
+              title: "BTech in Digital Games (EQF 6)",
+              period: "2013 – 2015",
+              org: "Universidade Católica de Pernambuco (UNICAP), Brazil",
+              desc: "PIBIC/FACEPE Scientific Initiation Fellow."
+            }
+          ]
+        },
+        {
+          title: "Research, Publications & Teaching",
+          meta: "Springer LNCS · Lattes · CiênciaVitae",
+          entries: [
+            {
+              title: "Assistant Professor I & Researcher",
+              period: "08/2019 – Present",
+              org: "Universidade Católica de Pernambuco (UNICAP) · Computer Science, Digital Games & Internet Systems",
+              desc: "Teach Game Design, Level Design, Software Engineering, 2D/3D Game Programming (C, C#, Unity), Web Programming, and Interaction Design. Member of the Structuring Teaching Core (NDE)."
+            },
+            {
+              title: "Peer-Reviewed Publications (Springer LNCS)",
+              period: "Research",
+              org: "Lecture Notes in Computer Science (Springer)",
+              desc: "Published peer-reviewed papers on serious games, gamification, and education (Doctor Who: Legacy; Digital Game for Teaching and Learning; A Novel Serious Game for Supply Chains)."
+            },
+            {
+              title: "Speaking & Tech Community",
+              period: "Community",
+              org: "Campus Party Nordeste · EDUCA-PE Game Jam",
+              desc: "Speaker at Campus Party Nordeste/Recife and Jury Member at EDUCA-PE Game Jam."
+            }
+          ],
+          links: [
+            { label: "Lattes CV (CNPq)", url: "https://busca-cv-lattes.cnpq.br/curriculo/1916664448861686" },
+            { label: "CiênciaVitae (Portugal)", url: "https://www.cienciavitae.pt/portal/FE10-4A74-6F1F" },
+            { label: "ORCID", url: "https://orcid.org/0000-0001-9366-5877" }
+          ]
+        },
+        {
+          title: "Extension Projects & Technology Transfer",
+          meta: "20+ Deliveries · 2 INPI Registrations",
+          entries: [
+            {
+              title: "General Coordinator & Tech Lead — Combogó UNICAP",
+              period: "08/2020 – Present",
+              org: "Interactive Solutions Agency · UNICAP",
+              desc: "Led multidisciplinary teams delivering 20+ projects in serious games, Virtual and Augmented Reality, 3D photogrammetry, and gamified software for Prefeitura do Recife, SEBRAE, Hospital de Câncer de Pernambuco (HCP), Fundo Brasil, and NGOs."
+            },
+            {
+              title: "R&D Grants & Software Intellectual Property",
+              period: "Applied R&D",
+              org: "PIBIC / FACEPE · INPI",
+              desc: "Managed scientific and innovation grants resulting in two Windows software registrations with INPI: Fonoli (childhood literacy, Reg. 512026002308-4) and GameFisio (Augmented Reality physiotherapy rehabilitation, Reg. 512026002383-1)."
+            }
+          ]
+        }
+      ]
+    },
     contact: {
       title: "Contact",
       formTitle: "Send a message",
