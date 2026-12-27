@@ -473,6 +473,24 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
       links: []
     }
   ],
+  chat: {
+    fabLabel: "Perguntar sobre Rennan",
+    title: "Assistente do Rennan",
+    subtitle: "IA com RAG · Perfil público",
+    close: "Fechar",
+    greeting:
+      "Olá. Sou o assistente do Rennan Raffaele. Posso responder a dúvidas sobre sua trajetória profissional, projetos, competências técnicas, pesquisa acadêmica e disponibilidade para Portugal ou remoto UE.",
+    placeholder: "Escreva sua pergunta...",
+    send: "Enviar",
+    thinking: "Consultando a base de conhecimento...",
+    errorFallback:
+      "O assistente de IA está temporariamente indisponível. Você pode falar com o Rennan diretamente pelo formulário de contato ou pelo WhatsApp.",
+    starters: [
+      "Qual a experiência do Rennan em Game Design e Unity?",
+      "Quais são os principais projetos com IA e RAG?",
+      "Qual a disponibilidade para relocalização para Portugal?"
+    ]
+  },
   footer: {
     copyright: "© 2026 Rennan Cavalcante Raffaele."
   }
