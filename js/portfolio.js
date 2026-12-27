@@ -511,6 +511,34 @@
       .join("");
   }
 
+  function initMobileMenu() {
+    const btn = document.getElementById("mobileMenuBtn");
+    const drawer = document.getElementById("mobileNavDrawer");
+    if (!btn || !drawer) return;
+
+    const close = () => {
+      drawer.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    };
+
+    btn.addEventListener("click", () => {
+      const willOpen = !drawer.classList.contains("open");
+      drawer.classList.toggle("open", willOpen);
+      btn.setAttribute("aria-expanded", String(willOpen));
+    });
+
+    drawer.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", close);
+    });
+  }
+
+  function updateWhatsappFab(data) {
+    const fab = document.getElementById("floatingWhatsapp");
+    if (!fab || !data.nav || !data.nav.whatsappLabel) return;
+    fab.setAttribute("aria-label", data.nav.whatsappLabel);
+    fab.setAttribute("title", data.nav.whatsappLabel);
+  }
+
   function renderAll(data) {
     renderMetrics(data);
     renderFilterTabs(data);
@@ -521,6 +549,7 @@
     startIdentityRotator(data);
     updateThemeIcon();
     updateLanguageDropdownUI();
+    updateWhatsappFab(data);
   }
 
   document.addEventListener("DOMContentLoaded", () => {
@@ -529,6 +558,7 @@
     i18n.applyStaticTranslations();
     renderAll(i18n.getLocaleData());
     initLanguageDropdown();
+    initMobileMenu();
     initContactForm();
 
     const themeBtn = document.getElementById("themeToggleBtn");

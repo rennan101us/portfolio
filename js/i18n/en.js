@@ -8,11 +8,13 @@ window.PORTFOLIO_LOCALES["en"] = {
       "Portfolio of Rennan Cavalcante Raffaele, PhD: Game Designer, Full-Stack Software Developer, Applied AI, Virtual Reality and Augmented Reality."
   },
   nav: {
+    brand: "Rennan Portfolio",
     projects: "Projects",
     stack: "Skills",
     contact: "Contact",
     themeLight: "Switch to light mode",
-    themeDark: "Switch to dark mode"
+    themeDark: "Switch to dark mode",
+    whatsappLabel: "Chat on WhatsApp"
   },
   hero: {
     identityPrefix: "I am a",
