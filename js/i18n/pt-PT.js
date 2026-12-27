@@ -15,7 +15,8 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
     themeDark: "Alternar para modo escuro"
   },
   hero: {
-    role: "Game Designer & Engenheiro de Software — Full-Stack, IA, Realidade Virtual e Aumentada",
+    identityPrefix: "Eu sou",
+    identities: ["Game Designer", "Full-Stack Dev", "AI Engineer", "Investigador", "Líder Técnico"],
     bio: "Doutor em Psicologia Cognitiva (grau reconhecido em Portugal pela DGES — EQF 8) e Mestre em Design e Desenvolvimento de Jogos Digitais pela UBI (Covilhã, Portugal). Mais de 7 anos a liderar equipas multidisciplinares na conceção de jogos premiados, gamificação, aplicações web full-stack, ferramentas com IA generativa e soluções de Realidade Virtual e Realidade Aumentada.",
     availability: "Recife, Brasil · Disponível para relocalização para Portugal (Tech Visa / D3) ou Remoto UE",
     ctaProjects: "Explorar projetos",
@@ -62,7 +63,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         "Português — Nativo · Inglês — Avançado (C1 Leitura, Escrita e Compreensão Oral; B2 Produção e Interação Oral — Cambridge)"
     },
     contact: {
-      title: "Contacto & Currículos",
+      title: "Contacto",
       formTitle: "Enviar mensagem",
       subjectLabel: "Assunto",
       subjectPlaceholder: "Ex.: Oportunidade em Game Design / Engenharia de Software",
@@ -72,9 +73,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       messagePlaceholder: "Escreva a sua mensagem, detalhes da vaga ou proposta de projeto...",
       sendBtn: "Enviar mensagem",
       sentFeedback: "A abrir o cliente de e-mail com a mensagem preenchida para rennancrpt@gmail.com.",
-      channelsTitle: "Canais & Currículos em PDF",
-      cvPt: "Currículo em Português (PDF)",
-      cvEn: "Currículo em Inglês (PDF)"
+      channelsTitle: "Canais Diretos"
     }
   },
   skillCategories: [
@@ -188,12 +187,12 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         "Transição estruturada entre gestão de memória/ponteiros em C e programação orientada a objetos em C# para Unity.",
         "Adotado em turmas universitárias da UNICAP como apoio à aprendizagem inicial de programação."
       ],
-      cover: "assets/img/projects/codeleveler-battle.png",
+      cover: "assets/img/projects/codeleveler-landing.png",
       gallery: [
-        "assets/img/projects/codeleveler-battle.png",
-        "assets/img/projects/codeleveler-csharp.png",
-        "assets/img/projects/codeleveler-c.png",
-        "assets/img/projects/codeleveler-map.jpg"
+        "assets/img/projects/codeleveler-landing.png",
+        "assets/img/projects/codeleveler-bosses.png",
+        "assets/img/projects/codeleveler-dimensions.png",
+        "assets/img/projects/codeleveler-battle.png"
       ],
       links: [{ label: "codeleveler.vercel.app", url: "https://codeleveler.vercel.app" }]
     },
@@ -212,8 +211,8 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         "Ilustração autoral da mascote no Procreate com vetorização em SVG.",
         "Aplicação web leve e responsiva concebida de ponta a ponta."
       ],
-      cover: "assets/img/projects/comboboy.svg",
-      gallery: ["assets/img/projects/comboboy.svg"],
+      cover: "assets/img/projects/comboboy-chat.png",
+      gallery: ["assets/img/projects/comboboy-chat.png"],
       links: [{ label: "comboboy.vercel.app", url: "https://comboboy.vercel.app" }]
     },
     {
@@ -263,28 +262,40 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       links: [{ label: "itch.io/o-resgate-de-farya", url: "https://oresgatedefarya.itch.io/o-resgate-de-farya" }]
     },
     {
-      id: "unicap-portals",
+      id: "unicap-jogos",
       year: "2026",
-      title: "Portais Institucionais — UNICAP",
+      title: "Jogos Digitais — UNICAP",
       categories: ["fullstack"],
       role: "Programador Full-Stack (ponta a ponta)",
       highlight: "Web · Institucional",
-      summary: "Conceção, desenvolvimento e publicação dos sites institucionais da licenciatura em Jogos Digitais e da agência de extensão Combogó da UNICAP.",
+      summary: "Conceção, desenvolvimento e publicação do site institucional do curso de Jogos Digitais da Universidade Católica de Pernambuco.",
       stack: ["HTML5", "CSS3", "JavaScript", "Vercel"],
       methodology: ["Arquitetura de Informação", "Design Responsivo"],
       highlights: [
-        "Desenvolvimento integral de dois portais institucionais orientados a clareza informativa e desempenho.",
-        "Publicação contínua na Vercel com estrutura modular de fácil manutenção."
+        "Portal institucional orientado à apresentação do curso, grade curricular e projetos académicos.",
+        "Publicação contínua na Vercel com carregamento rápido e estrutura modular."
       ],
       cover: "assets/img/projects/unicap-jogos-real.png",
-      gallery: [
-        "assets/img/projects/unicap-jogos-real.png",
-        "assets/img/projects/combogo-logo.png"
+      gallery: ["assets/img/projects/unicap-jogos-real.png"],
+      links: [{ label: "jogosdigitaisunicap.vercel.app", url: "https://jogosdigitaisunicap.vercel.app" }]
+    },
+    {
+      id: "unicap-combogo",
+      year: "2026",
+      title: "Combogó — UNICAP",
+      categories: ["fullstack"],
+      role: "Programador Full-Stack (ponta a ponta)",
+      highlight: "Web · Agência de Extensão",
+      summary: "Conceção, desenvolvimento e publicação do site institucional do projeto de extensão Combogó UNICAP — Agência de Soluções Interativas.",
+      stack: ["HTML5", "CSS3", "JavaScript", "Vercel"],
+      methodology: ["Arquitetura de Informação", "Design Responsivo"],
+      highlights: [
+        "Vitrine institucional dos projetos de jogos sérios, Realidade Virtual e Aumentada desenvolvidos com parceiros públicos e privados.",
+        "Interface responsiva publicada na Vercel para divulgação científica e institucional."
       ],
-      links: [
-        { label: "jogosdigitaisunicap.vercel.app", url: "https://jogosdigitaisunicap.vercel.app" },
-        { label: "combogounicap.vercel.app", url: "https://combogounicap.vercel.app" }
-      ]
+      cover: "assets/img/projects/combogo-real.png",
+      gallery: ["assets/img/projects/combogo-real.png"],
+      links: [{ label: "combogounicap.vercel.app", url: "https://combogounicap.vercel.app" }]
     },
     {
       id: "cooperativa",
@@ -318,10 +329,10 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         "Desenvolvimento de interface nativa com foco em desempenho e coerência no ecossistema Apple.",
         "Separação clara entre a camada de UI em SwiftUI e o motor C++ subjacente."
       ],
-      cover: "assets/img/projects/nxn-launcher-cleardark.png",
+      cover: "assets/img/projects/nxn-ui.gif",
       gallery: [
-        "assets/img/projects/nxn-launcher-cleardark.png",
-        "assets/img/projects/nxn-launcher-icon.png"
+        "assets/img/projects/nxn-ui.gif",
+        "assets/img/projects/nxn-features.gif"
       ],
       links: [{ label: "GitHub", url: "https://github.com/rennan101us/nxnative_Launcher" }]
     },
@@ -363,6 +374,6 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
     }
   ],
   footer: {
-    copyright: "© 2026 Rennan Cavalcante Raffaele, PhD."
+    copyright: "© 2026 Rennan Cavalcante Raffaele."
   }
 };

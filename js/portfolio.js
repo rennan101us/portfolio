@@ -5,6 +5,8 @@
 (function () {
   const THEME_KEY = "portfolio_theme_v2";
   let activeFilter = "all";
+  let identityTimer = null;
+  let identityIndex = 0;
 
   const FLAG_SVGS = {
     "pt-PT": `<svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true"><rect width="9.5" height="16" fill="#006600"/><rect x="9.5" width="14.5" height="16" fill="#FF0000"/><circle cx="9.5" cy="8" r="3.2" fill="#FFCC00"/></svg>`,
@@ -172,11 +174,7 @@
         if (p.cover) {
           if (p.cover.endsWith(".svg")) {
             mediaClass += " contain-light";
-          } else if (
-            p.cover.includes("logo") ||
-            p.cover.includes("nxn-launcher") ||
-            p.cover.includes("quark-1")
-          ) {
+          } else if (p.cover.includes("logo") || p.cover.includes("quark-1")) {
             mediaClass += " contain-dark";
           }
         }
@@ -373,11 +371,41 @@
     });
   }
 
+  function startIdentityRotator(data) {
+    if (identityTimer) {
+      clearInterval(identityTimer);
+      identityTimer = null;
+    }
+
+    const wordEl = document.getElementById("rotatingIdentity");
+    const list = (data.hero && data.hero.identities) || [];
+    if (!wordEl || list.length === 0) return;
+
+    identityIndex = 0;
+    wordEl.classList.remove("exit", "enter");
+    wordEl.textContent = list[0];
+
+    if (list.length <= 1) return;
+
+    identityTimer = setInterval(() => {
+      wordEl.classList.add("exit");
+      setTimeout(() => {
+        identityIndex = (identityIndex + 1) % list.length;
+        wordEl.classList.remove("exit");
+        wordEl.classList.add("enter");
+        wordEl.textContent = list[identityIndex];
+        void wordEl.offsetWidth;
+        wordEl.classList.remove("enter");
+      }, 280);
+    }, 2400);
+  }
+
   function renderAll(data) {
     renderMetrics(data);
     renderFilterTabs(data);
     renderProjects(data);
     renderSkills(data);
+    startIdentityRotator(data);
     updateThemeIcon();
     updateLanguageDropdownUI();
   }

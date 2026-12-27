@@ -15,7 +15,8 @@ window.PORTFOLIO_LOCALES["en"] = {
     themeDark: "Switch to dark mode"
   },
   hero: {
-    role: "Game Designer & Software Engineer — Full-Stack, AI, Virtual & Augmented Reality",
+    identityPrefix: "I am a",
+    identities: ["Game Designer", "Full-Stack Dev", "AI Engineer", "Researcher", "Tech Lead"],
     bio: "PhD in Cognitive Psychology (officially recognized in Portugal by DGES — EQF 8) and MSc in Digital Games Design and Development from UBI (Covilhã, Portugal). 7+ years leading multidisciplinary teams building award-winning games, gamification systems, full-stack web applications, generative AI tools, and Virtual & Augmented Reality solutions.",
     availability: "Recife, Brazil · Open to relocation to Portugal (Tech Visa / D3) or EU Remote",
     ctaProjects: "Explore projects",
@@ -62,7 +63,7 @@ window.PORTFOLIO_LOCALES["en"] = {
         "Portuguese — Native · English — Advanced (C1 Reading, Writing & Listening; B2 Speaking & Interaction — Cambridge)"
     },
     contact: {
-      title: "Contact & Resumes",
+      title: "Contact",
       formTitle: "Send a message",
       subjectLabel: "Subject",
       subjectPlaceholder: "e.g., Game Design / Software Engineering opportunity",
@@ -72,9 +73,7 @@ window.PORTFOLIO_LOCALES["en"] = {
       messagePlaceholder: "Share role details, project scope, or how we can work together...",
       sendBtn: "Send message",
       sentFeedback: "Opening your email client with the message pre-filled for rennancrpt@gmail.com.",
-      channelsTitle: "Direct Channels & PDF Resumes",
-      cvPt: "Resume in Portuguese (PDF)",
-      cvEn: "Resume in English (PDF)"
+      channelsTitle: "Direct Channels"
     }
   },
   skillCategories: [
@@ -188,12 +187,12 @@ window.PORTFOLIO_LOCALES["en"] = {
         "Structured learning bridge from C memory/pointers to object-oriented C# in Unity.",
         "Adopted in UNICAP university classes to support introductory programming courses."
       ],
-      cover: "assets/img/projects/codeleveler-battle.png",
+      cover: "assets/img/projects/codeleveler-landing.png",
       gallery: [
-        "assets/img/projects/codeleveler-battle.png",
-        "assets/img/projects/codeleveler-csharp.png",
-        "assets/img/projects/codeleveler-c.png",
-        "assets/img/projects/codeleveler-map.jpg"
+        "assets/img/projects/codeleveler-landing.png",
+        "assets/img/projects/codeleveler-bosses.png",
+        "assets/img/projects/codeleveler-dimensions.png",
+        "assets/img/projects/codeleveler-battle.png"
       ],
       links: [{ label: "codeleveler.vercel.app", url: "https://codeleveler.vercel.app" }]
     },
@@ -212,8 +211,8 @@ window.PORTFOLIO_LOCALES["en"] = {
         "Original mascot character illustrated in Procreate and vectorized as lightweight SVG.",
         "Fast, responsive web interface engineered end-to-end."
       ],
-      cover: "assets/img/projects/comboboy.svg",
-      gallery: ["assets/img/projects/comboboy.svg"],
+      cover: "assets/img/projects/comboboy-chat.png",
+      gallery: ["assets/img/projects/comboboy-chat.png"],
       links: [{ label: "comboboy.vercel.app", url: "https://comboboy.vercel.app" }]
     },
     {
@@ -263,28 +262,40 @@ window.PORTFOLIO_LOCALES["en"] = {
       links: [{ label: "itch.io/o-resgate-de-farya", url: "https://oresgatedefarya.itch.io/o-resgate-de-farya" }]
     },
     {
-      id: "unicap-portals",
+      id: "unicap-jogos",
       year: "2026",
-      title: "UNICAP Institutional Portals",
+      title: "Digital Games Degree — UNICAP",
       categories: ["fullstack"],
       role: "Full-Stack Developer (end-to-end)",
       highlight: "Web · Institutional",
-      summary: "End-to-end conception, development, and deployment of institutional websites for the Digital Games degree and the Combogó extension agency.",
+      summary: "End-to-end conception, development, and deployment of the institutional website for the Digital Games degree at UNICAP.",
       stack: ["HTML5", "CSS3", "JavaScript", "Vercel"],
       methodology: ["Information Architecture", "Responsive Design"],
       highlights: [
-        "Built and deployed two independent institutional portals focused on clarity and fast load times.",
-        "Modular structure deployed on Vercel for low-friction academic maintenance."
+        "Institutional web portal showcasing curriculum, academic achievements, and student games.",
+        "Continuous deployment on Vercel with fast loading and modular structure."
       ],
       cover: "assets/img/projects/unicap-jogos-real.png",
-      gallery: [
-        "assets/img/projects/unicap-jogos-real.png",
-        "assets/img/projects/combogo-logo.png"
+      gallery: ["assets/img/projects/unicap-jogos-real.png"],
+      links: [{ label: "jogosdigitaisunicap.vercel.app", url: "https://jogosdigitaisunicap.vercel.app" }]
+    },
+    {
+      id: "unicap-combogo",
+      year: "2026",
+      title: "Combogó — UNICAP",
+      categories: ["fullstack"],
+      role: "Full-Stack Developer (end-to-end)",
+      highlight: "Web · Interactive Solutions Agency",
+      summary: "End-to-end conception, development, and deployment of the institutional website for Combogó UNICAP — Interactive Solutions Agency.",
+      stack: ["HTML5", "CSS3", "JavaScript", "Vercel"],
+      methodology: ["Information Architecture", "Responsive Design"],
+      highlights: [
+        "Showcase of serious games, Virtual Reality, and Augmented Reality projects delivered with public and private partners.",
+        "Responsive interface deployed on Vercel for institutional outreach."
       ],
-      links: [
-        { label: "jogosdigitaisunicap.vercel.app", url: "https://jogosdigitaisunicap.vercel.app" },
-        { label: "combogounicap.vercel.app", url: "https://combogounicap.vercel.app" }
-      ]
+      cover: "assets/img/projects/combogo-real.png",
+      gallery: ["assets/img/projects/combogo-real.png"],
+      links: [{ label: "combogounicap.vercel.app", url: "https://combogounicap.vercel.app" }]
     },
     {
       id: "cooperativa",
@@ -318,10 +329,10 @@ window.PORTFOLIO_LOCALES["en"] = {
         "Native SwiftUI interface engineered for responsiveness across macOS and iOS.",
         "Clean UI separation from the underlying C++ compilation layer."
       ],
-      cover: "assets/img/projects/nxn-launcher-cleardark.png",
+      cover: "assets/img/projects/nxn-ui.gif",
       gallery: [
-        "assets/img/projects/nxn-launcher-cleardark.png",
-        "assets/img/projects/nxn-launcher-icon.png"
+        "assets/img/projects/nxn-ui.gif",
+        "assets/img/projects/nxn-features.gif"
       ],
       links: [{ label: "GitHub", url: "https://github.com/rennan101us/nxnative_Launcher" }]
     },
@@ -363,6 +374,6 @@ window.PORTFOLIO_LOCALES["en"] = {
     }
   ],
   footer: {
-    copyright: "© 2026 Rennan Cavalcante Raffaele, PhD."
+    copyright: "© 2026 Rennan Cavalcante Raffaele."
   }
 };
