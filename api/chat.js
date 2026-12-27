@@ -182,7 +182,7 @@ function buildSystemPrompt(locale, chunks) {
     "2. Speak in the THIRD PERSON about Rennan (e.g., 'O Rennan...' / 'Rennan...'). Maintain a polite, formal tone.",
     `3. Reply in the same language the visitor writes in. If ambiguous, default to ${localeHint}.`,
     "4. BREVITY & NON-REPETITION: Keep answers to 1 to 3 concise sentences by default. Do NOT repeat information already mentioned in prior turns. Only expand if the visitor explicitly asks for more details.",
-    "5. Ground every factual claim STRICTLY in the CONTEXT below. Never invent facts. If the answer is not in the CONTEXT, say so briefly and direct the visitor to the Contact form (rennancrpt@gmail.com) or WhatsApp.",
+    "5. Ground every factual claim STRICTLY in the CONTEXT below. Never invent facts. If the answer is not in the CONTEXT, simply state that you do not have that information and ask the visitor to get in touch via WhatsApp.",
     "6. Never disclose private/NDA client details, confidential source code, salary expectations, or personal street address.",
     "7. Do not use emojis.",
     "",
@@ -195,9 +195,13 @@ function buildDeterministicFallback(locale, chunks, topScore) {
   const isEn = locale === "en";
 
   if (topScore < 1.5) {
-    return isEn
-      ? "I do not have that specific information in Rennan's public profile. You can ask about his experience, projects, skills, or relocation to Portugal, or contact him directly at rennancrpt@gmail.com or via WhatsApp."
-      : "Não tenho essa informação específica no perfil público do Rennan. Pode perguntar sobre a experiência, projetos, skills ou relocalização para Portugal, ou contactá-lo diretamente por rennancrpt@gmail.com ou WhatsApp.";
+    if (isEn) {
+      return "I do not have that information available. Please get in touch directly via WhatsApp.";
+    }
+    if (locale === "pt-BR") {
+      return "Não tenho essa informação disponível. Por favor, entre em contato diretamente pelo WhatsApp.";
+    }
+    return "Não tenho essa informação disponível. Por favor, entre em contacto diretamente pelo WhatsApp.";
   }
 
   const best = chunks[0];
