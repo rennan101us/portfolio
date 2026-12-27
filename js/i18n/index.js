@@ -1,17 +1,18 @@
 /**
- * Lightweight, zero-dependency i18n controller supporting pt-BR, pt-PT, and en.
- * Resolves initial locale from URL (?lang=), localStorage, or browser language.
+ * Lightweight, zero-dependency i18n controller supporting pt-PT (default), pt-BR, and en.
+ * Resolves initial locale from URL (?lang=) or localStorage, defaulting to pt-PT.
  */
 (function () {
-  const SUPPORTED = ["pt-BR", "pt-PT", "en"];
-  const STORAGE_KEY = "portfolio_locale";
+  const SUPPORTED = ["pt-PT", "pt-BR", "en"];
+  const STORAGE_KEY = "portfolio_locale_v2";
 
   function normalizeLocale(raw) {
     if (!raw) return null;
     const lower = String(raw).toLowerCase();
     if (lower === "pt-pt" || lower === "pt_pt") return "pt-PT";
-    if (lower === "pt-br" || lower === "pt_br" || lower === "pt") return "pt-BR";
+    if (lower === "pt-br" || lower === "pt_br") return "pt-BR";
     if (lower.startsWith("en")) return "en";
+    if (lower === "pt") return "pt-PT";
     return null;
   }
 
@@ -27,8 +28,7 @@
       // Ignore storage restrictions
     }
 
-    const fromBrowser = normalizeLocale(navigator.language || navigator.userLanguage);
-    return fromBrowser || "en";
+    return "pt-PT";
   }
 
   function getByPath(obj, path) {
@@ -41,7 +41,7 @@
 
     getLocaleData() {
       const locales = window.PORTFOLIO_LOCALES || {};
-      return locales[this.current] || locales["en"] || locales["pt-BR"];
+      return locales[this.current] || locales["pt-PT"] || locales["en"];
     },
 
     t(path) {
@@ -83,6 +83,14 @@
         const translated = getByPath(data, key);
         if (typeof translated === "string") {
           el.textContent = translated;
+        }
+      });
+
+      document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-placeholder");
+        const translated = getByPath(data, key);
+        if (typeof translated === "string") {
+          el.setAttribute("placeholder", translated);
         }
       });
 

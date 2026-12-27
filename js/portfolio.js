@@ -1,7 +1,9 @@
 /**
- * Portfolio UI renderer bound to PortfolioI18n (pt-BR, pt-PT, en).
+ * Portfolio UI renderer bound to PortfolioI18n (pt-PT default, pt-BR, en)
+ * and Dark (default) / Light theme toggle.
  */
 (function () {
+  const THEME_KEY = "portfolio_theme_v1";
   let activeFilter = "all";
 
   function escapeHtml(str) {
@@ -10,6 +12,44 @@
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
+  }
+
+  function getSavedTheme() {
+    try {
+      const saved = localStorage.getItem(THEME_KEY);
+      if (saved === "light" || saved === "dark") return saved;
+    } catch (_) {
+      // Ignore storage restrictions
+    }
+    return "dark";
+  }
+
+  function applyTheme(theme) {
+    const resolved = theme === "light" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", resolved);
+    try {
+      localStorage.setItem(THEME_KEY, resolved);
+    } catch (_) {
+      // Ignore storage restrictions
+    }
+    updateThemeToggleLabel();
+  }
+
+  function updateThemeToggleLabel() {
+    const btn = document.getElementById("themeToggleBtn");
+    const labelEl = document.getElementById("themeToggleLabel");
+    const sunIcon = document.getElementById("iconSun");
+    const moonIcon = document.getElementById("iconMoon");
+    if (!btn || !labelEl) return;
+
+    const currentTheme = document.documentElement.getAttribute("data-theme") || "dark";
+    const data = window.PortfolioI18n.getLocaleData();
+    const isDark = currentTheme === "dark";
+
+    labelEl.textContent = isDark ? data.nav.themeLight : data.nav.themeDark;
+    btn.setAttribute("aria-label", labelEl.textContent);
+    if (sunIcon) sunIcon.style.display = isDark ? "inline-block" : "none";
+    if (moonIcon) moonIcon.style.display = isDark ? "none" : "inline-block";
   }
 
   function renderMetrics(data) {
@@ -31,7 +71,7 @@
     const el = document.getElementById("filterTabs");
     if (!el) return;
     const filters = data.sections.projects.filters;
-    const keys = ["all", "fullstack", "games", "product", "ip"];
+    const keys = ["all", "games", "fullstack", "product", "ip"];
 
     el.innerHTML = keys
       .map(
@@ -72,10 +112,15 @@
         if (p.cover) {
           if (p.cover.endsWith(".svg")) {
             mediaClass += " contain-light";
-          } else if (p.cover.includes("logo") || p.cover.includes("nxn-launcher") || p.cover.includes("quark-1")) {
+          } else if (
+            p.cover.includes("logo") ||
+            p.cover.includes("nxn-launcher") ||
+            p.cover.includes("quark-1")
+          ) {
             mediaClass += " contain-dark";
           }
         }
+
         const mediaHtml = p.cover
           ? `
             <div class="${mediaClass}">
@@ -124,6 +169,38 @@
     });
   }
 
+  function renderSkills(data) {
+    const grid = document.getElementById("skillsGrid");
+    if (grid && Array.isArray(data.skillCategories)) {
+      grid.innerHTML = data.skillCategories
+        .map(
+          (cat) => `
+          <div class="skill-card">
+            <h3 class="skill-card-title">${escapeHtml(cat.title)}</h3>
+            <div class="skill-list">
+              ${cat.skills
+                .map(
+                  (s) => `
+                  <div>
+                    <div class="skill-row-head">
+                      <span class="skill-name">${escapeHtml(s.name)}</span>
+                      <span class="skill-pct">${s.level}%</span>
+                    </div>
+                    <div class="skill-track" role="progressbar" aria-valuenow="${s.level}" aria-valuemin="0" aria-valuemax="100" aria-label="${escapeHtml(s.name)}">
+                      <div class="skill-fill" style="width: ${s.level}%"></div>
+                    </div>
+                  </div>
+                `
+                )
+                .join("")}
+            </div>
+          </div>
+        `
+        )
+        .join("");
+    }
+  }
+
   function renderExperience(data) {
     const workEl = document.getElementById("experienceList");
     const eduEl = document.getElementById("educationList");
@@ -163,21 +240,6 @@
         )
         .join("");
     }
-  }
-
-  function renderStack(data) {
-    const el = document.getElementById("stackTable");
-    if (!el) return;
-    el.innerHTML = data.stackGroups
-      .map(
-        (g) => `
-        <div class="stack-row">
-          <div class="stack-category">${escapeHtml(g.category)}</div>
-          <div class="stack-items">${escapeHtml(g.items)}</div>
-        </div>
-      `
-      )
-      .join("");
   }
 
   function openModal(projectId) {
@@ -237,7 +299,7 @@
         <p>${escapeHtml(project.summary)}</p>
       </div>
       <div class="modal-section">
-        <h4>${escapeHtml(labels.stack)} & ${escapeHtml(labels.methodology)}</h4>
+        <h4>${escapeHtml(labels.stack)} &amp; ${escapeHtml(labels.methodology)}</h4>
         <p class="spec-mono">${escapeHtml(project.stack.join(", "))} · ${escapeHtml(project.methodology.join(", "))}</p>
       </div>
       <div class="modal-section">
@@ -270,18 +332,51 @@
     document.body.style.overflow = "";
   }
 
+  function initContactForm() {
+    const form = document.getElementById("contactForm");
+    const feedback = document.getElementById("contactFeedback");
+    if (!form) return;
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const subject = (document.getElementById("contactSubject")?.value || "").trim();
+      const email = (document.getElementById("contactEmail")?.value || "").trim();
+      const message = (document.getElementById("contactMessage")?.value || "").trim();
+      if (!subject || !email || !message) return;
+
+      const body = `From: ${email}\n\n${message}`;
+      const mailto = `mailto:rennancrpt@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailto;
+
+      if (feedback) {
+        feedback.textContent = window.PortfolioI18n.t("sections.contact.sentFeedback");
+      }
+    });
+  }
+
   function renderAll(data) {
     renderMetrics(data);
     renderFilterTabs(data);
     renderProjects(data);
+    renderSkills(data);
     renderExperience(data);
-    renderStack(data);
+    updateThemeToggleLabel();
   }
 
   document.addEventListener("DOMContentLoaded", () => {
     const i18n = window.PortfolioI18n;
+    applyTheme(getSavedTheme());
     i18n.applyStaticTranslations();
     renderAll(i18n.getLocaleData());
+    initContactForm();
+
+    const themeBtn = document.getElementById("themeToggleBtn");
+    if (themeBtn) {
+      themeBtn.addEventListener("click", () => {
+        const current = document.documentElement.getAttribute("data-theme") || "dark";
+        applyTheme(current === "dark" ? "light" : "dark");
+      });
+    }
 
     document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
       btn.addEventListener("click", () => {
