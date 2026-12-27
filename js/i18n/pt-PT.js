@@ -3,21 +3,20 @@ window.PORTFOLIO_LOCALES = window.PORTFOLIO_LOCALES || {};
 window.PORTFOLIO_LOCALES["pt-PT"] = {
   meta: {
     langAttr: "pt-PT",
-    title: "Rennan Raffaele, PhD — Game Designer & Engenheiro de Software | Full-Stack, IA & Unity/XR",
+    title: "Rennan Raffaele, PhD — Game Designer & Engenheiro de Software",
     description:
-      "Portfólio de Rennan Cavalcante Raffaele, PhD: Game Designer, Engenheiro de Software Full-Stack, IA Aplicada e Unity/XR. Disponível para relocalização em Portugal e Remoto UE."
+      "Portfólio de Rennan Cavalcante Raffaele, PhD: Game Designer, Engenheiro de Software Full-Stack, IA Aplicada, Realidade Virtual e Realidade Aumentada."
   },
   nav: {
     projects: "Projetos",
-    experience: "Experiência",
-    stack: "Skills & Metodologias",
+    stack: "Skills",
     contact: "Contacto",
-    themeLight: "Modo Claro",
-    themeDark: "Modo Escuro"
+    themeLight: "Alternar para modo claro",
+    themeDark: "Alternar para modo escuro"
   },
   hero: {
-    role: "Game Designer & Engenheiro de Software — Full-Stack, IA & Unity / XR",
-    bio: "Doutor em Psicologia Cognitiva (grau reconhecido em Portugal pela DGES — EQF 8) e Mestre em Design e Desenvolvimento de Jogos Digitais pela UBI (Covilhã, Portugal). Mais de 7 anos a liderar equipas multidisciplinares na conceção de jogos premiados, gamificação, aplicações web full-stack, ferramentas com IA generativa e soluções de Realidade Aumentada/Virtual.",
+    role: "Game Designer & Engenheiro de Software — Full-Stack, IA, Realidade Virtual e Aumentada",
+    bio: "Doutor em Psicologia Cognitiva (grau reconhecido em Portugal pela DGES — EQF 8) e Mestre em Design e Desenvolvimento de Jogos Digitais pela UBI (Covilhã, Portugal). Mais de 7 anos a liderar equipas multidisciplinares na conceção de jogos premiados, gamificação, aplicações web full-stack, ferramentas com IA generativa e soluções de Realidade Virtual e Realidade Aumentada.",
     availability: "Recife, Brasil · Disponível para relocalização para Portugal (Tech Visa / D3) ou Remoto UE",
     ctaProjects: "Explorar projetos",
     ctaCv: "Descarregar CV (PDF)",
@@ -32,10 +31,9 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
   sections: {
     projects: {
       title: "Projetos Selecionados",
-      subtitle: "Game design, aplicações web full-stack, ferramentas com IA, jogos premiados e propriedade intelectual.",
       filters: {
         all: "Todos",
-        games: "Game Design & XR",
+        games: "Game Design & VR/AR",
         fullstack: "Full-Stack & IA",
         product: "Produto & UI/UX",
         ip: "Propriedade Intelectual (INPI)"
@@ -51,23 +49,21 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         links: "Ligações do Projeto"
       }
     },
-    experience: {
-      title: "Experiência & Formação",
-      subtitle: "Percurso profissional em game design, liderança técnica, engenharia de software e ensino superior.",
-      workTitle: "Experiência Profissional",
-      eduTitle: "Formação Académica & Reconhecimentos"
-    },
     stack: {
-      title: "Skills Técnicas & Metodologias",
-      subtitle: "Nível de domínio prático em tecnologias, motores de jogo, IA generativa e gestão ágil.",
-      methodsLabel: "Metodologias, Ferramentas & Idiomas",
-      methodsText:
-        "Scrum, Kanban, Metas SMART, Teoria da Autodeterminação (SDT), Teoria da Carga Cognitiva, Playtesting, Git, GitHub, GitLab, VS Code, Android Studio, Xcode · Português (Nativo), Inglês (Avançado C1/B2 — Cambridge)"
+      title: "Skills Técnicas",
+      methodologiesTitle: "Metodologias",
+      methodologiesItems:
+        "Scrum, Kanban, Metas SMART, Playtesting, Design Centrado no Utilizador, Validação de Usabilidade, Aprendizagem Baseada em Jogos",
+      toolsTitle: "Ferramentas & Versionamento",
+      toolsItems:
+        "Git, GitHub, GitLab, VS Code, Android Studio, Xcode, Lovable, Google Stitch, Muse, Figcraft, Photocraft, Vectorcraft",
+      languagesTitle: "Idiomas",
+      languagesItems:
+        "Português — Nativo · Inglês — Avançado (C1 Leitura, Escrita e Compreensão Oral; B2 Produção e Interação Oral — Cambridge)"
     },
     contact: {
       title: "Contacto & Currículos",
-      subtitle: "Disponível para funções de Game Designer, Engenheiro de Software (Full-Stack, IA, Unity/XR) e Liderança Técnica em Portugal ou em regime remoto na União Europeia.",
-      formTitle: "Enviar mensagem direta",
+      formTitle: "Enviar mensagem",
       subjectLabel: "Assunto",
       subjectPlaceholder: "Ex.: Oportunidade em Game Design / Engenharia de Software",
       emailLabel: "O seu e-mail",
@@ -85,45 +81,56 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
     {
       title: "Game Design & Motores de Jogo",
       skills: [
-        { name: "Game Design & Level Design", level: 95 },
-        { name: "Unity Engine (2D/3D, XR, 6.5)", level: 95 },
-        { name: "Gamificação & Psicologia Cognitiva", level: 95 },
-        { name: "C# (.NET / Unity)", level: 92 },
-        { name: "Godot Engine", level: 80 },
+        { name: "Game Design", level: 95 },
+        { name: "Level Design", level: 92 },
+        { name: "Gamificação", level: 95 },
+        { name: "Unity (2D/3D, Realidade Virtual e Realidade Aumentada)", level: 95 },
+        { name: "Godot", level: 80 },
         { name: "Unreal Engine", level: 75 }
       ]
     },
     {
-      title: "Full-Stack & Mobile",
+      title: "Linguagens de Programação",
       skills: [
-        { name: "HTML5, CSS3 & Tailwind CSS", level: 95 },
-        { name: "JavaScript & TypeScript", level: 90 },
+        { name: "C#", level: 92 },
+        { name: "C", level: 90 },
+        { name: "C++", level: 82 },
+        { name: "JavaScript", level: 90 },
+        { name: "TypeScript", level: 86 },
+        { name: "HTML5", level: 95 },
+        { name: "CSS3", level: 92 },
+        { name: "Swift", level: 82 },
+        { name: "Lua", level: 82 },
+        { name: "Python", level: 80 }
+      ]
+    },
+    {
+      title: "Frameworks, Backend & Cloud",
+      skills: [
+        { name: "Tailwind CSS", level: 92 },
         { name: "React", level: 88 },
-        { name: "C & C++", level: 88 },
-        { name: "Swift & SwiftUI", level: 82 },
-        { name: "Flutter & Electron", level: 80 },
-        { name: "Python & Lua", level: 82 }
-      ]
-    },
-    {
-      title: "IA Generativa & AI Engineering",
-      skills: [
-        { name: "AI Agents, Prompt & Context Engineering", level: 95 },
-        { name: "Claude Code, Codex, Dots, Antigravity & Cursor", level: 95 },
-        { name: "RAG & APIs LLM (Gemini / OpenAI)", level: 92 },
-        { name: "Otimização de Tokens & Fluxos Agênticos", level: 90 },
-        { name: "Muse & Google AI Studio", level: 88 }
-      ]
-    },
-    {
-      title: "Backend, Cloud & Design UI/UX",
-      skills: [
-        { name: "Figma (UI/UX & Prototipagem)", level: 92 },
-        { name: "Photoshop, Illustrator & Procreate", level: 90 },
-        { name: "Firebase, Firestore & Supabase", level: 88 },
-        { name: "SQLite, MongoDB & Back4App", level: 85 },
+        { name: "SwiftUI", level: 82 },
+        { name: "Flutter", level: 80 },
+        { name: "Electron", level: 80 },
+        { name: "Firebase & Firestore", level: 88 },
+        { name: "Supabase", level: 86 },
         { name: "AWS Services", level: 82 },
-        { name: "Lovable, Google Stitch, Figcraft & Vectorcraft", level: 88 }
+        { name: "SQLite", level: 85 },
+        { name: "MongoDB", level: 82 },
+        { name: "Back4App", level: 82 }
+      ]
+    },
+    {
+      title: "IA Generativa & Design UI/UX",
+      skills: [
+        { name: "AI Agents & Prompt / Context Engineering", level: 95 },
+        { name: "Claude Code, OpenAI (Codex, Dots), Antigravity & Cursor", level: 95 },
+        { name: "RAG & APIs LLM (Google AI Studio / OpenAI)", level: 92 },
+        { name: "Otimização de Tokens", level: 90 },
+        { name: "Figma (UI/UX & Prototipagem)", level: 92 },
+        { name: "Adobe Photoshop", level: 90 },
+        { name: "Adobe Illustrator", level: 88 },
+        { name: "Procreate", level: 90 }
       ]
     }
   ],
@@ -143,8 +150,8 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         "Progressão gamificada em formato cozy RPG concebida para facilitar a aprendizagem de Lua.",
         "Arquitetura preparada para utilização imediata no browser, sem instalação."
       ],
-      cover: "assets/img/projects/takuna-cover.jpg",
-      gallery: ["assets/img/projects/takuna-cover.jpg"],
+      cover: "assets/img/projects/takuna-real.png",
+      gallery: ["assets/img/projects/takuna-real.png"],
       links: [{ label: "takuna.com.br", url: "https://takuna.com.br" }]
     },
     {
@@ -156,14 +163,14 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       highlight: "EdTech · Ensino Básico",
       summary: "Plataforma web educacional para escolas, professores e alunos do ensino básico nas disciplinas de Matemática, História, Línguas, Geografia e Ciências.",
       stack: ["Figma", "UI/UX Design", "Game Design", "Prototipagem"],
-      methodology: ["Design Centrado no Utilizador", "Gamificação", "Teoria da Carga Cognitiva"],
+      methodology: ["Design Centrado no Utilizador", "Gamificação"],
       highlights: [
         "Arquitetura de interface e experiência de utilização adaptada a escolas, docentes e crianças.",
         "Sistemas de motivação e progressão multidisciplinar alinhados ao ensino básico.",
-        "Fluxos simplificados para minimizar o atrito cognitivo em contexto escolar e doméstico."
+        "Fluxos simplificados para utilização em contexto escolar e doméstico."
       ],
-      cover: "assets/img/projects/eduquex-cover.jpg",
-      gallery: ["assets/img/projects/eduquex-cover.jpg"],
+      cover: "assets/img/projects/eduquex-real.png",
+      gallery: ["assets/img/projects/eduquex-real.png"],
       links: [{ label: "eduquex.com.br", url: "https://eduquex.com.br" }]
     },
     {
@@ -174,8 +181,8 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       role: "Programador Full-Stack & Game Designer",
       highlight: "EdTech · C & C# para Unity",
       summary: "Plataforma web gamificada para ensino prático de C e C# orientado à Unity Engine, com desafios táticos em formato RPG.",
-      stack: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript", "C", "C# / Unity"],
-      methodology: ["Aprendizagem Baseada em Jogos", "Teoria da Autodeterminação (SDT)"],
+      stack: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript", "C", "C#", "Unity"],
+      methodology: ["Aprendizagem Baseada em Jogos", "Gamificação"],
       highlights: [
         "Desenvolvimento integral (Front-End, Back-End, interface responsiva em Tailwind CSS e desenho pedagógico).",
         "Transição estruturada entre gestão de memória/ponteiros em C e programação orientada a objetos em C# para Unity.",
@@ -197,11 +204,11 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       categories: ["fullstack"],
       role: "Programador Full-Stack & Ilustrador",
       highlight: "IA Generativa · RAG",
-      summary: "Assistente web educacional com RAG e Google AI Studio API para apoiar estudantes no desenvolvimento de jogos em Unity 6.5 e C#.",
+      summary: "Assistente web educacional com RAG e Google AI Studio API para apoiar estudantes no desenvolvimento de jogos em Unity e C#.",
       stack: ["JavaScript", "RAG", "Google AI Studio / Gemini API", "SVG", "Procreate"],
       methodology: ["Prompt & Context Engineering", "Otimização de Tokens"],
       highlights: [
-        "Integração de RAG focado nas especificações e novas APIs do Unity 6.5.",
+        "Integração de RAG focado em documentação técnica e APIs da Unity.",
         "Ilustração autoral da mascote no Procreate com vetorização em SVG.",
         "Aplicação web leve e responsiva concebida de ponta a ponta."
       ],
@@ -218,7 +225,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       highlight: "50.000+ utilizadores · MIT Tech Review LATAM & GovTech Summit 2025",
       summary: "Plataforma de gamificação corporativa e educacional dedicada ao desenvolvimento de soft skills em jovens, desenvolvida pela Startup Happen.",
       stack: ["Figma", "UI/UX Design", "Gamificação", "Prototipagem Interativa"],
-      methodology: ["Teoria da Autodeterminação (SDT)", "Testes de Usabilidade", "Validação Empírica"],
+      methodology: ["Testes de Usabilidade", "Validação Empírica"],
       highlights: [
         "Conceção das mecânicas de gamificação, arquitetura UI/UX e testes de validação com utilizadores reais.",
         "Mais de 50.000 estudantes e utilizadores alcançados.",
@@ -240,12 +247,12 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       role: "Programador & Gestor de Projeto",
       highlight: "4 Prémios SBGames 2023",
       summary: "Jogo digital 2D para Android vencedor de 4 prémios no SBGames 2023 (Melhor Jogo, Arte, Narrativa e Vídeo).",
-      stack: ["Unity Engine", "C#", "Android"],
-      methodology: ["Scrum", "Playtesting Semanal", "Psicologia Cognitiva Aplicada"],
+      stack: ["Unity", "C#", "Android"],
+      methodology: ["Scrum", "Playtesting Semanal"],
       highlights: [
         "Gestão ágil de uma equipa multidisciplinar de 6 pessoas (programadores e artistas).",
         "Arquitetura orientada a componentes em C# com elevado desacoplamento.",
-        "Ritmo narrativo e experiência de jogo fundamentados em investigação de Psicologia Cognitiva."
+        "Premiado em 4 categorias no SBGames 2023."
       ],
       cover: "assets/img/projects/farya-1.png",
       gallery: [
@@ -269,8 +276,11 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         "Desenvolvimento integral de dois portais institucionais orientados a clareza informativa e desempenho.",
         "Publicação contínua na Vercel com estrutura modular de fácil manutenção."
       ],
-      cover: "assets/img/projects/combogo-logo.png",
-      gallery: ["assets/img/projects/combogo-logo.png"],
+      cover: "assets/img/projects/unicap-jogos-real.png",
+      gallery: [
+        "assets/img/projects/unicap-jogos-real.png",
+        "assets/img/projects/combogo-logo.png"
+      ],
       links: [
         { label: "jogosdigitaisunicap.vercel.app", url: "https://jogosdigitaisunicap.vercel.app" },
         { label: "combogounicap.vercel.app", url: "https://combogounicap.vercel.app" }
@@ -290,8 +300,8 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         "Arquitetura de interface orientada a fluxos rápidos de oferta e pedido de boleias.",
         "Publicação web responsiva preparada para integração com serviços de mobilidade."
       ],
-      cover: "assets/img/projects/cooperativa-cover.jpg",
-      gallery: ["assets/img/projects/cooperativa-cover.jpg"],
+      cover: "assets/img/projects/cooperativa-real.png",
+      gallery: ["assets/img/projects/cooperativa-real.png"],
       links: [{ label: "cooperativa-teste.vercel.app", url: "https://cooperativa-teste.vercel.app" }]
     },
     {
@@ -313,7 +323,7 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
         "assets/img/projects/nxn-launcher-cleardark.png",
         "assets/img/projects/nxn-launcher-icon.png"
       ],
-      links: [{ label: "GitHub", url: "https://github.com/rennan101us" }]
+      links: [{ label: "GitHub", url: "https://github.com/rennan101us/nxnative_Launcher" }]
     },
     {
       id: "fonoli",
@@ -323,14 +333,14 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       role: "Gestor de Projeto",
       highlight: "Registo INPI n.º 512026002308-4",
       summary: "Aplicação Windows educacional com registo oficial de software no INPI para apoio à alfabetização infantil (letras, fonemas e sílabas).",
-      stack: ["Windows", "Unity / C#", "Desenho Pedagógico"],
-      methodology: ["Gestão Ágil (Scrum/Kanban)", "Validação Pedagógica"],
+      stack: ["Windows", "Unity", "C#"],
+      methodology: ["Scrum", "Kanban", "Validação Pedagógica"],
       highlights: [
         "Coordenação de equipa multidisciplinar e validação lúdica para literacia inicial.",
         "Propriedade intelectual registada formalmente no INPI."
       ],
-      cover: "assets/img/projects/fonoli-cover.jpg",
-      gallery: ["assets/img/projects/fonoli-cover.jpg"],
+      cover: null,
+      gallery: [],
       links: []
     },
     {
@@ -340,80 +350,16 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
       categories: ["ip", "games"],
       role: "Gestor de Projeto",
       highlight: "Registo INPI n.º 512026002383-1",
-      summary: "Aplicação Windows em Realidade Aumentada (RA) com registo no INPI para apoio à reabilitação através de movimentos fisioterapêuticos.",
-      stack: ["Windows", "Realidade Aumentada (RA)", "Unity / C#"],
-      methodology: ["Gestão Ágil (Scrum/Kanban)", "Health Games & Acessibilidade"],
+      summary: "Aplicação Windows em Realidade Aumentada para apoio à reabilitação através de movimentos fisioterapêuticos.",
+      stack: ["Windows", "Realidade Aumentada", "Unity", "C#"],
+      methodology: ["Scrum", "Kanban", "Health Games"],
       highlights: [
         "Gestão do desenvolvimento de exercícios terapêuticos interativos assistidos por Realidade Aumentada.",
         "Registo oficial de software no INPI (n.º 512026002383-1)."
       ],
-      cover: "assets/img/projects/gamefisio-cover.jpg",
-      gallery: ["assets/img/projects/gamefisio-cover.jpg"],
+      cover: null,
+      gallery: [],
       links: []
-    }
-  ],
-  experience: [
-    {
-      period: "08/2020 – Atual",
-      role: "Líder Técnico e Coordenador de Projetos (Soluções Interativas & XR)",
-      org: "Combogó UNICAP — Agência de Soluções Interativas · Recife, Brasil",
-      items: [
-        "Liderança de equipas multidisciplinares (programadores, artistas 2D/3D e game designers) na entrega de mais de 20 projetos de jogos sérios, XR (VR/AR), fotogrametria 3D e software gamificado para parceiros públicos e privados no Brasil (Prefeitura do Recife, SEBRAE, Hospital de Câncer de Pernambuco e ONGs).",
-        "Gestão de ciclos ágeis (Scrum/Kanban), captação de bolsas de I&D (PIBIC/FACEPE) e cooperação universidade-empresa.",
-        "Gestão de dois softwares Windows registados no INPI: Fonoli (educacional) e GameFisio (saúde/RA)."
-      ]
-    },
-    {
-      period: "2022 – 2024",
-      role: "Game Designer & Especialista em Gamificação (Contratado — Via Verde)",
-      org: "Startup Happen / Plataforma Quark · Recife, Brasil",
-      items: [
-        "Conceção de mecânicas de gamificação, arquitetura UI/UX, prototipagem interativa e validação de usabilidade na plataforma Quark (soft skills), com mais de 50.000 utilizadores.",
-        "Solução premiada pelo MIT Tech Review LATAM e pelo GovTech Summit 2025."
-      ]
-    },
-    {
-      period: "08/2019 – Atual",
-      role: "Professor Assistente I & Investigador (Computação e Jogos Digitais)",
-      org: "Universidade Católica de Pernambuco (UNICAP) · Recife, Brasil",
-      items: [
-        "Docência em Engenharia de Software, Programação Web, Programação de Jogos 2D/3D (C, C#, Unity), Programação Estruturada, Design de Interação, Análise de Interfaces e Game/Level Design.",
-        "Membro do Núcleo Docente Estruturante (NDE), orientando projetos de desenvolvimento full-stack, IA aplicada e Unity/XR."
-      ]
-    },
-    {
-      period: "2018",
-      role: "Docente de Pós-Graduação e Ensino Técnico",
-      org: "ESM/FAMA & Instituto Federal de Pernambuco (IFPE) · Recife, Brasil",
-      items: [
-        "Docência em Projeto e Design de Interfaces para Web (IFPE) e Marketing para Jogos na Pós-Graduação (ESM/FAMA)."
-      ]
-    }
-  ],
-  education: [
-    {
-      period: "2019 – 2023",
-      degree: "Doutoramento em Psicologia Cognitiva (EQF 8)",
-      institution: "Universidade Federal de Pernambuco (UFPE), Brasil",
-      detail: "Reconhecido em Portugal pela DGES (Reg. n.º 120250024188, 2025) · Bolseiro CNPq."
-    },
-    {
-      period: "2015 – 2017",
-      degree: "Mestrado em Design e Desenvolvimento de Jogos Digitais (EQF 7)",
-      institution: "Universidade da Beira Interior (UBI), Covilhã, Portugal",
-      detail: "Classificação: 16 valores · Dissertação em Interfaces Imersivas de Realidade Virtual."
-    },
-    {
-      period: "2013 – 2015",
-      degree: "Licenciatura Tecnológica em Jogos Digitais (EQF 6)",
-      institution: "Universidade Católica de Pernambuco (UNICAP), Brasil",
-      detail: "Bolseiro de Iniciação Científica (PIBIC/FACEPE)."
-    },
-    {
-      period: "Publicações & Conferências",
-      degree: "Springer LNCS · Campus Party Nordeste · EDUCA-PE Game Jam",
-      institution: "Produção científica e participação em eventos tecnológicos",
-      detail: "Artigos publicados na Springer LNCS (jogos sérios e educação), orador na Campus Party Nordeste e membro do júri na EDUCA-PE Game Jam."
     }
   ],
   footer: {

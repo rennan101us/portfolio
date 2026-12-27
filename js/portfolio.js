@@ -1,10 +1,22 @@
 /**
- * Portfolio UI renderer bound to PortfolioI18n (pt-PT default, pt-BR, en)
- * and Dark (default) / Light theme toggle.
+ * Portfolio UI renderer bound to PortfolioI18n (pt-PT default, pt-BR, en),
+ * Warm Obsidian Dark (default) / Light theme toggle, and Flag Language Dropdown.
  */
 (function () {
-  const THEME_KEY = "portfolio_theme_v1";
+  const THEME_KEY = "portfolio_theme_v2";
   let activeFilter = "all";
+
+  const FLAG_SVGS = {
+    "pt-PT": `<svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true"><rect width="9.5" height="16" fill="#006600"/><rect x="9.5" width="14.5" height="16" fill="#FF0000"/><circle cx="9.5" cy="8" r="3.2" fill="#FFCC00"/></svg>`,
+    "pt-BR": `<svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#009C3B"/><polygon points="12,2 22,8 12,14 2,8" fill="#FFDF00"/><circle cx="12" cy="8" r="3.3" fill="#002776"/></svg>`,
+    en: `<svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#012169"/><path d="M0,0 L24,16 M24,0 L0,16" stroke="#FFFFFF" stroke-width="2.6"/><path d="M0,0 L24,16 M24,0 L0,16" stroke="#C8102E" stroke-width="1.3"/><path d="M12,0 V16 M0,8 H24" stroke="#FFFFFF" stroke-width="4.2"/><path d="M12,0 V16 M0,8 H24" stroke="#C8102E" stroke-width="2.2"/></svg>`
+  };
+
+  const LANG_CODES = {
+    "pt-PT": "PT-PT",
+    "pt-BR": "PT-BR",
+    en: "EN"
+  };
 
   function escapeHtml(str) {
     return String(str)
@@ -32,24 +44,72 @@
     } catch (_) {
       // Ignore storage restrictions
     }
-    updateThemeToggleLabel();
+    updateThemeIcon();
   }
 
-  function updateThemeToggleLabel() {
+  function updateThemeIcon() {
     const btn = document.getElementById("themeToggleBtn");
-    const labelEl = document.getElementById("themeToggleLabel");
     const sunIcon = document.getElementById("iconSun");
     const moonIcon = document.getElementById("iconMoon");
-    if (!btn || !labelEl) return;
+    if (!btn) return;
 
     const currentTheme = document.documentElement.getAttribute("data-theme") || "dark";
     const data = window.PortfolioI18n.getLocaleData();
     const isDark = currentTheme === "dark";
 
-    labelEl.textContent = isDark ? data.nav.themeLight : data.nav.themeDark;
-    btn.setAttribute("aria-label", labelEl.textContent);
+    const label = isDark ? data.nav.themeLight : data.nav.themeDark;
+    btn.setAttribute("aria-label", label);
+    btn.setAttribute("title", label);
     if (sunIcon) sunIcon.style.display = isDark ? "inline-block" : "none";
     if (moonIcon) moonIcon.style.display = isDark ? "none" : "inline-block";
+  }
+
+  function updateLanguageDropdownUI() {
+    const locale = window.PortfolioI18n.current;
+    const flagSlot = document.getElementById("currentLangFlag");
+    const codeSlot = document.getElementById("currentLangCode");
+    if (flagSlot) flagSlot.innerHTML = FLAG_SVGS[locale] || FLAG_SVGS["pt-PT"];
+    if (codeSlot) codeSlot.textContent = LANG_CODES[locale] || "PT-PT";
+
+    document.querySelectorAll("[data-lang-option]").forEach((opt) => {
+      const active = opt.getAttribute("data-lang-option") === locale;
+      opt.classList.toggle("active", active);
+      opt.setAttribute("aria-selected", String(active));
+    });
+  }
+
+  function initLanguageDropdown() {
+    const dropdown = document.getElementById("langDropdown");
+    const trigger = document.getElementById("langTrigger");
+    if (!dropdown || !trigger) return;
+
+    const close = () => {
+      dropdown.classList.remove("open");
+      trigger.setAttribute("aria-expanded", "false");
+    };
+
+    trigger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const willOpen = !dropdown.classList.contains("open");
+      dropdown.classList.toggle("open", willOpen);
+      trigger.setAttribute("aria-expanded", String(willOpen));
+    });
+
+    document.querySelectorAll("[data-lang-option]").forEach((opt) => {
+      opt.addEventListener("click", () => {
+        const chosen = opt.getAttribute("data-lang-option");
+        window.PortfolioI18n.setLocale(chosen);
+        close();
+      });
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!dropdown.contains(e.target)) close();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") close();
+    });
   }
 
   function renderMetrics(data) {
@@ -201,47 +261,6 @@
     }
   }
 
-  function renderExperience(data) {
-    const workEl = document.getElementById("experienceList");
-    const eduEl = document.getElementById("educationList");
-
-    if (workEl) {
-      workEl.innerHTML = data.experience
-        .map(
-          (e) => `
-          <article class="entry-item">
-            <div class="entry-head">
-              <h4 class="entry-title">${escapeHtml(e.role)}</h4>
-              <span class="entry-period">${escapeHtml(e.period)}</span>
-            </div>
-            <p class="entry-org">${escapeHtml(e.org)}</p>
-            <ul class="entry-bullets">
-              ${e.items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
-            </ul>
-          </article>
-        `
-        )
-        .join("");
-    }
-
-    if (eduEl) {
-      eduEl.innerHTML = data.education
-        .map(
-          (ed) => `
-          <article class="entry-item">
-            <div class="entry-head">
-              <h4 class="entry-title">${escapeHtml(ed.degree)}</h4>
-              <span class="entry-period">${escapeHtml(ed.period)}</span>
-            </div>
-            <p class="entry-org">${escapeHtml(ed.institution)}</p>
-            <p class="entry-detail">${escapeHtml(ed.detail)}</p>
-          </article>
-        `
-        )
-        .join("");
-    }
-  }
-
   function openModal(projectId) {
     const data = window.PortfolioI18n.getLocaleData();
     const project = data.projects.find((p) => p.id === projectId);
@@ -359,8 +378,8 @@
     renderFilterTabs(data);
     renderProjects(data);
     renderSkills(data);
-    renderExperience(data);
-    updateThemeToggleLabel();
+    updateThemeIcon();
+    updateLanguageDropdownUI();
   }
 
   document.addEventListener("DOMContentLoaded", () => {
@@ -368,6 +387,7 @@
     applyTheme(getSavedTheme());
     i18n.applyStaticTranslations();
     renderAll(i18n.getLocaleData());
+    initLanguageDropdown();
     initContactForm();
 
     const themeBtn = document.getElementById("themeToggleBtn");
@@ -377,12 +397,6 @@
         applyTheme(current === "dark" ? "light" : "dark");
       });
     }
-
-    document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        i18n.setLocale(btn.getAttribute("data-lang-btn"));
-      });
-    });
 
     i18n.onChange((_locale, data) => {
       renderAll(data);
