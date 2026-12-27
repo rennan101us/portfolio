@@ -3,7 +3,7 @@ window.PORTFOLIO_LOCALES = window.PORTFOLIO_LOCALES || {};
 window.PORTFOLIO_LOCALES["en"] = {
   meta: {
     langAttr: "en",
-    title: "Rennan Raffaele, PhD | Game Designer & Software Developer",
+    title: "Rennan Portfolio",
     description:
       "Portfolio of Rennan Cavalcante Raffaele, PhD: Game Designer, Full-Stack Software Developer, Applied AI, Virtual Reality and Augmented Reality."
   },
@@ -198,12 +198,11 @@ window.PORTFOLIO_LOCALES["en"] = {
         { name: "Google Firebase & Firestore", level: 100 },
         { name: "HTML5", level: 95 },
         { name: "CSS3", level: 92 },
-        { name: "Tailwind CSS", level: 92 },
         { name: "React", level: 88 },
         { name: "Supabase", level: 88 },
+        { name: "PostgreSQL", level: 88 },
         { name: "SQLite", level: 86 },
         { name: "AWS Services", level: 82 },
-        { name: "MongoDB", level: 82 },
         { name: "SwiftUI", level: 82 },
         { name: "Flutter", level: 80 },
         { name: "Electron", level: 80 }
