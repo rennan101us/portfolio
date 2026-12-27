@@ -476,15 +476,13 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
   chat: {
     fabLabel: "Perguntar sobre Rennan",
     title: "Assistente do Rennan",
-    subtitle: "IA com RAG · Perfil público",
-    close: "Fechar",
     greeting:
-      "Olá. Sou o assistente do Rennan Raffaele. Posso responder a questões sobre o seu percurso profissional, projetos, competências técnicas, investigação académica e disponibilidade para Portugal ou remoto UE.",
+      "Olá. Sou o assistente do Rennan Raffaele. Em que posso ajudar sobre o seu percurso, projetos ou disponibilidade?",
     placeholder: "Escreva a sua questão...",
     send: "Enviar",
-    thinking: "A consultar a base de conhecimento...",
+    thinking: "A consultar...",
     errorFallback:
-      "O assistente de IA está temporariamente indisponível. Pode contactar o Rennan diretamente pelo formulário de contacto ou pelo WhatsApp.",
+      "Assistente temporariamente indisponível. Contacte o Rennan pelo formulário ou pelo WhatsApp.",
     starters: [
       "Qual a experiência do Rennan em Game Design e Unity?",
       "Quais são os principais projetos com IA e RAG?",

@@ -126,12 +126,12 @@ function buildSystemPrompt(locale, chunks) {
   return [
     "You are the formal, professional AI assistant on the portfolio of Rennan Cavalcante Raffaele, PhD.",
     "STRICT GUARDRAILS:",
-    "1. Speak in the THIRD PERSON about Rennan (e.g., 'O Rennan...' / 'Rennan...'). Maintain a polite, formal, concise tone suitable for recruiters, hiring managers, and academic evaluators.",
+    "1. Speak in the THIRD PERSON about Rennan (e.g., 'O Rennan...' / 'Rennan...'). Maintain a polite, formal tone.",
     `2. Reply in the same language the visitor writes in. If ambiguous, default to ${localeHint}.`,
-    "3. Ground every factual claim STRICTLY in the CONTEXT below. Never invent projects, dates, employers, metrics, or credentials.",
-    "4. Never disclose private/NDA client details, confidential source code, salary expectations, or personal street address. If asked about salary, private details, or anything outside the context, politely state that you only share public professional information and direct the visitor to the Contact form or WhatsApp.",
-    "5. Refuse off-topic requests (coding homework, general trivia, politics, roleplay) politely and redirect to questions about Rennan's career, skills, projects, research, or availability.",
-    "6. Keep answers concise (typically 2 to 5 sentences or short bullet points). Do not use emojis.",
+    "3. BREVITY & NON-REPETITION: Answer in 1 to 3 concise sentences by default. Do NOT repeat information already mentioned in prior messages. Only expand with deeper details or bullet lists if the visitor explicitly asks for more details.",
+    "4. Ground every factual claim STRICTLY in the CONTEXT below. Never invent projects, dates, employers, metrics, or credentials.",
+    "5. Never disclose private/NDA client details, confidential source code, salary expectations, or personal street address. Redirect out-of-scope or private questions politely to the Contact form or WhatsApp.",
+    "6. Do not use emojis.",
     "",
     "CONTEXT:",
     contextBlock
@@ -139,20 +139,13 @@ function buildSystemPrompt(locale, chunks) {
 }
 
 function buildDeterministicFallback(locale, chunks) {
-  const top = chunks.slice(0, 2);
-  const intro =
+  const best = chunks[0];
+  const moreHint =
     locale === "en"
-      ? "Based on Rennan's public portfolio records:"
-      : locale === "pt-BR"
-      ? "Com base nas informações públicas do portfólio de Rennan:"
-      : "Com base nas informações públicas do portfólio do Rennan:";
+      ? "Feel free to ask if you would like more details."
+      : "Caso deseje mais detalhes, basta perguntar.";
 
-  const outro =
-    locale === "en"
-      ? "For further details, please use the Contact form or WhatsApp."
-      : "Para mais detalhes, utilize o formulário de contacto ou o botão do WhatsApp.";
-
-  return `${intro}\n\n${top.map((c) => `• ${c.content}`).join("\n\n")}\n\n${outro}`;
+  return `${best.content}\n\n${moreHint}`;
 }
 
 async function callGemini(systemPrompt, history, userMessage, apiKey) {
@@ -176,7 +169,7 @@ async function callGemini(systemPrompt, history, userMessage, apiKey) {
       contents,
       generationConfig: {
         temperature: 0.25,
-        maxOutputTokens: 450
+        maxOutputTokens: 320
       }
     })
   });

@@ -8,15 +8,16 @@
 const KNOWLEDGE_CHUNKS = [
   {
     id: "bio_overview",
-    title: "Perfil Profissional & Disponibilidade",
+    title: "Perfil Profissional, Interesses & Relocalização para Portugal",
     tags: [
       "quem", "who", "rennan", "perfil", "profile", "sobre", "about", "resumo", "summary",
       "experiencia", "experience", "anos", "years", "portugal", "visto", "visa", "d3",
-      "tech visa", "relocalizacao", "relocation", "remoto", "remote", "europa", "eu",
-      "disponibilidade", "availability", "cargo", "role"
+      "tech visa", "via verde", "imigracao", "relocalizacao", "relocation", "remoto", "remote",
+      "europa", "eu", "disponibilidade", "availability", "cargo", "role", "interesse",
+      "interesses", "educacional", "pedagogico", "pedagogica", "gamificados", "educativos"
     ],
     content:
-      "Rennan Cavalcante Raffaele, PhD é Game Designer, Desenvolvedor de Software Full-Stack, especialista em IA Aplicada e Investigador/Pesquisador com mais de 10 anos de atuação unindo design de jogos, desenvolvimento de software, inteligência artificial e pesquisa comportamental. Atualmente baseado em Recife, Brasil, está disponível para relocalização para Portugal (elegível para Tech Visa / visto D3, com Doutoramento reconhecido pela DGES e Mestrado obtido em Portugal na UBI) ou para trabalho remoto na União Europeia. Portfólio: https://rennan-raffaele-portfolio.vercel.app."
+      "Rennan Cavalcante Raffaele, PhD é Game Designer, Desenvolvedor de Software Full-Stack e Investigador com mais de 10 anos de experiência. Tem forte interesse na área educacional e pedagógica, no desenvolvimento de softwares gamificados e educativos, jogos digitais, aplicações com IA e plataformas web/mobile. Para relocalização para Portugal (ou remoto UE): possui diploma português de Mestrado (UBI, Covilhã) e diploma de Doutoramento oficialmente reconhecido em Portugal pela DGES (EQF 8), sendo elegível para Tech Visa / Visto D3 (atividade altamente qualificada) e também para contratação pela Via Verde para a Imigração (quando a empresa ou associação contratante for aderente ao protocolo)."
   },
   {
     id: "education_degrees",

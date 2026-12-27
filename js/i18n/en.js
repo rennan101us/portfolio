@@ -476,15 +476,13 @@ window.PORTFOLIO_LOCALES["en"] = {
   chat: {
     fabLabel: "Ask about Rennan",
     title: "Rennan's Assistant",
-    subtitle: "RAG AI · Public profile",
-    close: "Close",
     greeting:
-      "Hello. I am Rennan Raffaele's portfolio assistant. I can answer questions about his professional background, projects, technical skills, academic research, and availability for Portugal relocation or EU remote roles.",
+      "Hello. I am Rennan Raffaele's assistant. How can I help with his background, projects, or availability?",
     placeholder: "Ask a question...",
     send: "Send",
-    thinking: "Searching knowledge base...",
+    thinking: "Searching...",
     errorFallback:
-      "The AI assistant is temporarily unavailable. Please reach out to Rennan directly via the Contact form or WhatsApp.",
+      "Assistant temporarily unavailable. Please reach Rennan via the Contact form or WhatsApp.",
     starters: [
       "What is Rennan's experience in Game Design and Unity?",
       "What are his main AI and RAG projects?",

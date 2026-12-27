@@ -1249,11 +1249,12 @@ img {
 
 .chat-fab {
   height: 46px;
-  padding: 0 15px;
+  min-width: 46px;
+  padding: 0 13px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 0;
   appearance: none;
   border-radius: var(--radius-md);
   background: var(--surface-elevated);
@@ -1264,32 +1265,50 @@ img {
   border: 1px solid var(--accent);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
   cursor: pointer;
-  transition: transform 150ms ease, background 150ms ease, border-color 150ms ease;
+  transition: transform 150ms ease, background 150ms ease, border-color 150ms ease, padding 200ms ease;
 }
 
-.chat-fab:hover {
+.chat-fab:hover,
+.chat-fab:focus-visible {
   background: var(--surface-subtle);
   transform: translateY(-2px);
+  padding: 0 15px;
 }
 
 .chat-fab-icon {
-  width: 18px;
-  height: 18px;
+  width: 19px;
+  height: 19px;
   color: var(--accent-text);
   flex-shrink: 0;
 }
 
-.chat-fab-label {
+.chat-fab-label,
+.whatsapp-fab-label {
   white-space: nowrap;
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  margin-left: 0;
+  transition: max-width 220ms cubic-bezier(0.16, 1, 0.3, 1), opacity 180ms ease, margin-left 200ms ease;
+}
+
+.chat-fab:hover .chat-fab-label,
+.chat-fab:focus-visible .chat-fab-label,
+.whatsapp-fab:hover .whatsapp-fab-label,
+.whatsapp-fab:focus-visible .whatsapp-fab-label {
+  max-width: 220px;
+  opacity: 1;
+  margin-left: 8px;
 }
 
 .whatsapp-fab {
   height: 46px;
-  padding: 0 16px;
+  min-width: 46px;
+  padding: 0 13px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 9px;
+  gap: 0;
   border-radius: var(--radius-md);
   background: #1f9d55;
   color: #ffffff;
@@ -1299,14 +1318,16 @@ img {
   letter-spacing: -0.01em;
   border: 1px solid rgba(255, 255, 255, 0.16);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
-  transition: transform 150ms ease, background 150ms ease, box-shadow 150ms ease;
+  transition: transform 150ms ease, background 150ms ease, box-shadow 150ms ease, padding 200ms ease;
 }
 
-.whatsapp-fab:hover {
+.whatsapp-fab:hover,
+.whatsapp-fab:focus-visible {
   background: #198748;
   color: #ffffff;
   text-decoration: none;
   transform: translateY(-2px);
+  padding: 0 16px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.34);
 }
 
@@ -1315,10 +1336,6 @@ img {
   height: 20px;
   flex-shrink: 0;
   display: block;
-}
-
-.whatsapp-fab-label {
-  white-space: nowrap;
 }
 
 /* Floating Chat Panel */
@@ -1360,26 +1377,22 @@ img {
   color: var(--ink);
 }
 
-.chat-subtitle {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  color: var(--accent-text);
-}
-
-.chat-close-btn {
+.chat-minimize-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
   appearance: none;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   background: transparent;
   color: var(--ink-secondary);
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  font-weight: 600;
-  padding: 5px 10px;
   cursor: pointer;
+  transition: background 120ms ease, color 120ms ease;
 }
 
-.chat-close-btn:hover {
+.chat-minimize-btn:hover {
   background: var(--surface-subtle);
   color: var(--ink);
 }
@@ -1616,14 +1629,5 @@ img {
   .contact-links .btn {
     flex: 1 1 calc(50% - 6px);
     justify-content: center;
-  }
-
-  .chat-fab-label {
-    display: none;
-  }
-
-  .chat-fab {
-    width: 44px;
-    padding: 0;
   }
 }

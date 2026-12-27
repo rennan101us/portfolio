@@ -276,11 +276,12 @@
 
   <aside id="chatPanel" class="chat-panel" role="dialog" aria-label="Assistente do portfólio">
     <div class="chat-header">
-      <div>
-        <div class="chat-title" data-i18n="chat.title">Assistente do Rennan</div>
-        <div class="chat-subtitle" data-i18n="chat.subtitle">IA com RAG · Perfil público</div>
-      </div>
-      <button type="button" id="chatCloseBtn" class="chat-close-btn" aria-label="Fechar" data-i18n="chat.close">Fechar</button>
+      <div class="chat-title" data-i18n="chat.title">Assistente do Rennan</div>
+      <button type="button" id="chatCloseBtn" class="chat-minimize-btn" aria-label="Minimizar" title="Minimizar">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+        </svg>
+      </button>
     </div>
     <div id="chatMessages" class="chat-messages"></div>
     <div id="chatStarters" class="chat-starters"></div>
