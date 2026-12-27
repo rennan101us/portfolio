@@ -2,7 +2,7 @@
 ~$*.docx
 Curriculo Atualizado/
 Second_Brain/
-docs/
+/docs/
 node_modules/
 .vercel/
 css/glass.css
@@ -12,5 +12,5 @@ css/modal.css
 css/tokens.css
 js/glass-effects.js
 js/data.js
-assets/docs/curriculo-dr-rennan-raffaele.docx
-assets/docs/curriculo-dr-rennan-raffaele.pdf
+assets//docs/curriculo-dr-rennan-raffaele.docx
+assets//docs/curriculo-dr-rennan-raffaele.pdf
