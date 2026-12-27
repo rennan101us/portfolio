@@ -52,15 +52,31 @@ window.PORTFOLIO_LOCALES["en"] = {
     },
     stack: {
       title: "Technical Skills",
-      methodologiesTitle: "Methodologies",
-      methodologiesItems:
-        "Scrum, Kanban, SMART Goals, Playtesting, User-Centered Design, Usability Validation, Game-Based Learning",
-      toolsTitle: "Tools & Versioning",
-      toolsItems:
-        "Git, GitHub, GitLab, VS Code, Android Studio, Xcode, Lovable, Google Stitch, Muse, Figcraft, Photocraft, Vectorcraft",
-      languagesTitle: "Languages",
-      languagesItems:
-        "Portuguese — Native · English — Advanced (C1 Reading, Writing & Listening; B2 Speaking & Interaction — Cambridge)"
+      metaCards: [
+        {
+          title: "Methodologies",
+          rows: [
+            { label: "Agile Delivery", value: "Scrum, Kanban & SMART Goals" },
+            { label: "Product & UX", value: "User-Centered Design & Usability Validation" },
+            { label: "Games & Learning", value: "Continuous Playtesting & Game-Based Learning" }
+          ]
+        },
+        {
+          title: "Tools & Versioning",
+          rows: [
+            { label: "Version Control", value: "Git, GitHub, GitLab" },
+            { label: "IDEs", value: "VS Code, Android Studio, Xcode" },
+            { label: "AI Design & Prototyping", value: "Lovable, Google Stitch, Muse, Figcraft, Photocraft, Vectorcraft" }
+          ]
+        },
+        {
+          title: "Languages",
+          rows: [
+            { label: "Native", value: "Portuguese", sub: "PT-PT / PT-BR" },
+            { label: "Professional", value: "English — Advanced", sub: "C1 Reading, Writing & Listening · B2 Speaking (Cambridge)" }
+          ]
+        }
+      ]
     },
     contact: {
       title: "Contact",

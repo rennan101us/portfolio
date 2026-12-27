@@ -52,15 +52,31 @@ window.PORTFOLIO_LOCALES["pt-PT"] = {
     },
     stack: {
       title: "Skills Técnicas",
-      methodologiesTitle: "Metodologias",
-      methodologiesItems:
-        "Scrum, Kanban, Metas SMART, Playtesting, Design Centrado no Utilizador, Validação de Usabilidade, Aprendizagem Baseada em Jogos",
-      toolsTitle: "Ferramentas & Versionamento",
-      toolsItems:
-        "Git, GitHub, GitLab, VS Code, Android Studio, Xcode, Lovable, Google Stitch, Muse, Figcraft, Photocraft, Vectorcraft",
-      languagesTitle: "Idiomas",
-      languagesItems:
-        "Português — Nativo · Inglês — Avançado (C1 Leitura, Escrita e Compreensão Oral; B2 Produção e Interação Oral — Cambridge)"
+      metaCards: [
+        {
+          title: "Metodologias",
+          rows: [
+            { label: "Gestão Ágil", value: "Scrum, Kanban & Metas SMART" },
+            { label: "Produto & UX", value: "Design Centrado no Utilizador & Validação de Usabilidade" },
+            { label: "Jogos & Ensino", value: "Playtesting Contínuo & Aprendizagem Baseada em Jogos" }
+          ]
+        },
+        {
+          title: "Ferramentas & Versionamento",
+          rows: [
+            { label: "Versionamento", value: "Git, GitHub, GitLab" },
+            { label: "IDEs", value: "VS Code, Android Studio, Xcode" },
+            { label: "Prototipagem & Design IA", value: "Lovable, Google Stitch, Muse, Figcraft, Photocraft, Vectorcraft" }
+          ]
+        },
+        {
+          title: "Idiomas",
+          rows: [
+            { label: "Língua Materna", value: "Português", sub: "Nativo (PT-PT / PT-BR)" },
+            { label: "Segunda Língua", value: "Inglês — Avançado", sub: "C1 Leitura, Escrita e Compreensão Oral · B2 Conversação (Cambridge)" }
+          ]
+        }
+      ]
     },
     contact: {
       title: "Contacto",

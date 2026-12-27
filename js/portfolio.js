@@ -400,11 +400,41 @@
     }, 2400);
   }
 
+  function renderMetaCards(data) {
+    const container = document.getElementById("metaCardsGrid");
+    const cards = data.sections && data.sections.stack && data.sections.stack.metaCards;
+    if (!container || !Array.isArray(cards)) return;
+
+    container.innerHTML = cards
+      .map(
+        (card) => `
+        <div class="meta-card">
+          <h3 class="meta-card-title">${escapeHtml(card.title)}</h3>
+          <ul class="meta-list">
+            ${card.rows
+              .map(
+                (row) => `
+                <li class="meta-list-item">
+                  ${row.label ? `<span class="meta-item-label">${escapeHtml(row.label)}</span>` : ""}
+                  <span class="meta-item-value">${escapeHtml(row.value)}</span>
+                  ${row.sub ? `<span class="meta-item-sub">${escapeHtml(row.sub)}</span>` : ""}
+                </li>
+              `
+              )
+              .join("")}
+          </ul>
+        </div>
+      `
+      )
+      .join("");
+  }
+
   function renderAll(data) {
     renderMetrics(data);
     renderFilterTabs(data);
     renderProjects(data);
     renderSkills(data);
+    renderMetaCards(data);
     startIdentityRotator(data);
     updateThemeIcon();
     updateLanguageDropdownUI();
