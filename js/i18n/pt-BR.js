@@ -3,9 +3,9 @@ window.PORTFOLIO_LOCALES = window.PORTFOLIO_LOCALES || {};
 window.PORTFOLIO_LOCALES["pt-BR"] = {
   meta: {
     langAttr: "pt-BR",
-    title: "Rennan Raffaele, PhD — Game Designer & Engenheiro de Software",
+    title: "Rennan Raffaele, PhD | Game Designer & Desenvolvedor de Software",
     description:
-      "Portfólio de Rennan Cavalcante Raffaele, PhD: Game Designer, Engenheiro de Software Full-Stack, IA Aplicada, Realidade Virtual e Realidade Aumentada."
+      "Portfólio de Rennan Cavalcante Raffaele, PhD: Game Designer, Desenvolvedor de Software Full-Stack, IA Aplicada, Realidade Virtual e Realidade Aumentada."
   },
   nav: {
     projects: "Projetos",
@@ -16,13 +16,13 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
   },
   hero: {
     identityPrefix: "Eu sou",
-    identities: ["Game Designer", "Full-Stack Dev", "AI Engineer", "Pesquisador", "Líder Técnico"],
-    bio: "Sou Game Designer, Engenheiro de Software Full-Stack e Doutor em Psicologia Cognitiva (grau reconhecido em Portugal pela DGES). Há mais de 10 anos uno design de jogos, engenharia de software, IA aplicada e pesquisa comportamental para criar produtos digitais envolventes — de jogos premiados e soluções em Realidade Virtual e Aumentada a plataformas web escaláveis.",
+    identities: ["Game Designer", "Full-Stack Dev", "AI Developer", "Pesquisador", "Líder Técnico"],
+    bio: "Sou Game Designer, Desenvolvedor de Software Full-Stack e Doutor em Psicologia Cognitiva (grau reconhecido em Portugal pela DGES). Há mais de 10 anos uno design de jogos, engenharia de software, IA aplicada e pesquisa comportamental para criar produtos digitais, desde jogos premiados e aplicações em Realidade Virtual e Aumentada a plataformas web e mobile escaláveis.",
     availability: "Recife, Brasil · Disponível para relocalização para Portugal (Tech Visa / D3) ou Remoto UE",
     ctaCv: "Baixar Currículo (PDF)",
     cvHref: "assets/docs/CV_Rennan_Raffaele_PT_Tech_ATS.pdf",
     metrics: [
-      { value: "10+ anos", label: "Game Design, Engenharia & Liderança" },
+      { value: "10+ anos", label: "Game Design, Desenvolvimento & Liderança" },
       { value: "20+", label: "Projetos entregues (Combogó UNICAP)" },
       { value: "50.000+", label: "Usuários impactados (Quark)" },
       { value: "2", label: "Registros de software no INPI" }
@@ -72,7 +72,7 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
           title: "Idiomas",
           rows: [
             { label: "Língua Materna", value: "Português", sub: "Nativo (PT-BR / PT-PT)" },
-            { label: "Segunda Língua", value: "Inglês — Avançado", sub: "C1 Leitura, Escrita e Compreensão Oral · B2 Conversação (Cambridge)" }
+            { label: "Segunda Língua", value: "Inglês (Avançado)", sub: "C1 Leitura, Escrita e Compreensão Oral · B2 Conversação (Cambridge)" }
           ]
         }
       ]
@@ -133,7 +133,7 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
           meta: "20+ Entregas · 2 Registros INPI",
           entries: [
             {
-              title: "Coordenador Geral & Líder Técnico — Combogó UNICAP",
+              title: "Coordenador Geral & Líder Técnico (Combogó UNICAP)",
               period: "08/2020 – Atual",
               org: "Agência de Soluções Interativas · UNICAP",
               desc: "Liderança de equipes multidisciplinares na entrega de mais de 20 projetos de jogos sérios, Realidade Virtual e Aumentada, fotogrametria 3D e software gamificado para Prefeitura do Recife, SEBRAE, Hospital de Câncer de Pernambuco (HCP), Fundo Brasil e ONGs."
@@ -152,13 +152,15 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
       title: "Contato",
       formTitle: "Enviar mensagem",
       subjectLabel: "Assunto",
-      subjectPlaceholder: "Ex.: Oportunidade em Game Design / Engenharia de Software",
+      subjectPlaceholder: "Ex.: Oportunidade em Game Design / Desenvolvimento de Software",
       emailLabel: "Seu e-mail",
       emailPlaceholder: "nome@empresa.com",
       messageLabel: "Mensagem",
       messagePlaceholder: "Escreva sua mensagem, detalhes da vaga ou proposta de projeto...",
       sendBtn: "Enviar mensagem",
-      sentFeedback: "Abrindo seu aplicativo de e-mail com a mensagem preenchida para rennancrpt@gmail.com.",
+      sendingFeedback: "Enviando mensagem...",
+      sentFeedback: "Mensagem enviada com sucesso para rennancrpt@gmail.com.",
+      fallbackFeedback: "Abrindo seu aplicativo de e-mail para enviar para rennancrpt@gmail.com.",
       channelsTitle: "Canais Diretos"
     }
   },
@@ -304,7 +306,7 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
       year: "2022–2024",
       title: "Plataforma Quark",
       categories: ["product", "games"],
-      role: "Game Designer & Especialista em Gamificação (PJ — Via Verde)",
+      role: "Game Designer & Especialista em Gamificação (PJ / Via Verde)",
       highlight: "50.000+ usuários · MIT Tech Review LATAM & GovTech Summit 2025",
       summary: "Plataforma de gamificação corporativa e educacional voltada ao desenvolvimento de soft skills para jovens, desenvolvida pela Startup Happen.",
       stack: ["Figma", "UI/UX Design", "Gamificação", "Prototipagem Interativa"],
@@ -348,7 +350,7 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
     {
       id: "unicap-jogos",
       year: "2026",
-      title: "Jogos Digitais — UNICAP",
+      title: "Jogos Digitais (UNICAP)",
       categories: ["fullstack"],
       role: "Desenvolvedor Full-Stack (ponta a ponta)",
       highlight: "Web · Institucional",
@@ -366,11 +368,11 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
     {
       id: "unicap-combogo",
       year: "2026",
-      title: "Combogó — UNICAP",
+      title: "Combogó (UNICAP)",
       categories: ["fullstack"],
       role: "Desenvolvedor Full-Stack (ponta a ponta)",
       highlight: "Web · Agência de Extensão",
-      summary: "Concepção, desenvolvimento e publicação do site institucional do projeto de extensão Combogó UNICAP — Agência de Soluções Interativas.",
+      summary: "Concepção, desenvolvimento e publicação do site institucional do projeto de extensão Combogó UNICAP, Agência de Soluções Interativas.",
       stack: ["HTML5", "CSS3", "JavaScript", "Vercel"],
       methodology: ["Arquitetura de Informação", "Design Responsivo"],
       highlights: [

@@ -3,9 +3,9 @@ window.PORTFOLIO_LOCALES = window.PORTFOLIO_LOCALES || {};
 window.PORTFOLIO_LOCALES["en"] = {
   meta: {
     langAttr: "en",
-    title: "Rennan Raffaele, PhD — Game Designer & Software Engineer",
+    title: "Rennan Raffaele, PhD | Game Designer & Software Developer",
     description:
-      "Portfolio of Rennan Cavalcante Raffaele, PhD: Game Designer, Full-Stack Software Engineer, Applied AI, Virtual Reality and Augmented Reality."
+      "Portfolio of Rennan Cavalcante Raffaele, PhD: Game Designer, Full-Stack Software Developer, Applied AI, Virtual Reality and Augmented Reality."
   },
   nav: {
     projects: "Projects",
@@ -16,13 +16,13 @@ window.PORTFOLIO_LOCALES["en"] = {
   },
   hero: {
     identityPrefix: "I am a",
-    identities: ["Game Designer", "Full-Stack Dev", "AI Engineer", "Researcher", "Tech Lead"],
-    bio: "I am a Game Designer, Full-Stack Software Engineer, and PhD in Cognitive Psychology (officially recognized in Portugal by DGES). For over 10 years, I have combined game design, software engineering, applied AI, and behavioral research to build engaging digital products — from award-winning games and Virtual/Augmented Reality apps to scalable web platforms.",
+    identities: ["Game Designer", "Full-Stack Dev", "AI Developer", "Researcher", "Tech Lead"],
+    bio: "I am a Game Designer, Full-Stack Software Developer, and PhD in Cognitive Psychology (officially recognized in Portugal by DGES). For over 10 years, I have combined game design, software engineering, applied AI, and behavioral research to build digital products, from award-winning games and Virtual and Augmented Reality apps to scalable web and mobile platforms.",
     availability: "Recife, Brazil · Open to relocation to Portugal (Tech Visa / D3) or EU Remote",
     ctaCv: "Download Resume (PDF)",
     cvHref: "assets/docs/CV_Rennan_Raffaele_EN_Tech_ATS.pdf",
     metrics: [
-      { value: "10+ yrs", label: "Game Design, Engineering & Leadership" },
+      { value: "10+ yrs", label: "Game Design, Development & Leadership" },
       { value: "20+", label: "Projects delivered (Combogó UNICAP)" },
       { value: "50,000+", label: "Users impacted (Quark)" },
       { value: "2", label: "INPI software registrations" }
@@ -72,7 +72,7 @@ window.PORTFOLIO_LOCALES["en"] = {
           title: "Languages",
           rows: [
             { label: "Native", value: "Portuguese", sub: "PT-PT / PT-BR" },
-            { label: "Professional", value: "English — Advanced", sub: "C1 Reading, Writing & Listening · B2 Speaking (Cambridge)" }
+            { label: "Professional", value: "English (Advanced)", sub: "C1 Reading, Writing & Listening · B2 Speaking (Cambridge)" }
           ]
         }
       ]
@@ -133,7 +133,7 @@ window.PORTFOLIO_LOCALES["en"] = {
           meta: "20+ Deliveries · 2 INPI Registrations",
           entries: [
             {
-              title: "General Coordinator & Tech Lead — Combogó UNICAP",
+              title: "General Coordinator & Tech Lead (Combogó UNICAP)",
               period: "08/2020 – Present",
               org: "Interactive Solutions Agency · UNICAP",
               desc: "Led multidisciplinary teams delivering 20+ projects in serious games, Virtual and Augmented Reality, 3D photogrammetry, and gamified software for Prefeitura do Recife, SEBRAE, Hospital de Câncer de Pernambuco (HCP), Fundo Brasil, and NGOs."
@@ -152,13 +152,15 @@ window.PORTFOLIO_LOCALES["en"] = {
       title: "Contact",
       formTitle: "Send a message",
       subjectLabel: "Subject",
-      subjectPlaceholder: "e.g., Game Design / Software Engineering opportunity",
+      subjectPlaceholder: "e.g., Game Design / Software Development opportunity",
       emailLabel: "Your email",
       emailPlaceholder: "name@company.com",
       messageLabel: "Message",
       messagePlaceholder: "Share role details, project scope, or how we can work together...",
       sendBtn: "Send message",
-      sentFeedback: "Opening your email client with the message pre-filled for rennancrpt@gmail.com.",
+      sendingFeedback: "Sending message...",
+      sentFeedback: "Message sent successfully to rennancrpt@gmail.com.",
+      fallbackFeedback: "Opening your email client to send to rennancrpt@gmail.com.",
       channelsTitle: "Direct Channels"
     }
   },
@@ -304,7 +306,7 @@ window.PORTFOLIO_LOCALES["en"] = {
       year: "2022–2024",
       title: "Plataforma Quark",
       categories: ["product", "games"],
-      role: "Game Designer & Gamification Specialist (Contract — Via Verde)",
+      role: "Game Designer & Gamification Specialist (Contract / Via Verde)",
       highlight: "50,000+ users · MIT Tech Review LATAM & GovTech Summit 2025",
       summary: "Corporate and educational gamification platform focused on soft-skills development for youth, built by Startup Happen.",
       stack: ["Figma", "UI/UX Design", "Gamification", "Interactive Prototyping"],
@@ -348,7 +350,7 @@ window.PORTFOLIO_LOCALES["en"] = {
     {
       id: "unicap-jogos",
       year: "2026",
-      title: "Digital Games Degree — UNICAP",
+      title: "Digital Games Degree (UNICAP)",
       categories: ["fullstack"],
       role: "Full-Stack Developer (end-to-end)",
       highlight: "Web · Institutional",
@@ -366,11 +368,11 @@ window.PORTFOLIO_LOCALES["en"] = {
     {
       id: "unicap-combogo",
       year: "2026",
-      title: "Combogó — UNICAP",
+      title: "Combogó (UNICAP)",
       categories: ["fullstack"],
       role: "Full-Stack Developer (end-to-end)",
       highlight: "Web · Interactive Solutions Agency",
-      summary: "End-to-end conception, development, and deployment of the institutional website for Combogó UNICAP — Interactive Solutions Agency.",
+      summary: "End-to-end conception, development, and deployment of the institutional website for Combogó UNICAP, Interactive Solutions Agency.",
       stack: ["HTML5", "CSS3", "JavaScript", "Vercel"],
       methodology: ["Information Architecture", "Responsive Design"],
       highlights: [

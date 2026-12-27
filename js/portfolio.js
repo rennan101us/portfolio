@@ -357,19 +357,48 @@
     const feedback = document.getElementById("contactFeedback");
     if (!form) return;
 
-    form.addEventListener("submit", (e) => {
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
-      const subject = (document.getElementById("contactSubject")?.value || "").trim();
-      const email = (document.getElementById("contactEmail")?.value || "").trim();
-      const message = (document.getElementById("contactMessage")?.value || "").trim();
+      const subjectEl = document.getElementById("contactSubject");
+      const emailEl = document.getElementById("contactEmail");
+      const messageEl = document.getElementById("contactMessage");
+      const submitBtn = form.querySelector('button[type="submit"]');
+
+      const subject = (subjectEl?.value || "").trim();
+      const email = (emailEl?.value || "").trim();
+      const message = (messageEl?.value || "").trim();
       if (!subject || !email || !message) return;
 
-      const body = `From: ${email}\n\n${message}`;
-      const mailto = `mailto:rennancrpt@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      window.location.href = mailto;
+      if (submitBtn) submitBtn.disabled = true;
+      if (feedback) feedback.textContent = window.PortfolioI18n.t("sections.contact.sendingFeedback");
 
-      if (feedback) {
-        feedback.textContent = window.PortfolioI18n.t("sections.contact.sentFeedback");
+      try {
+        const res = await fetch("https://formsubmit.co/ajax/rennancrpt@gmail.com", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json"
+          },
+          body: JSON.stringify({
+            email,
+            _replyto: email,
+            _subject: `[Portfolio] ${subject}`,
+            subject,
+            message,
+            _captcha: "false"
+          })
+        });
+
+        if (!res.ok) throw new Error("Request failed");
+        form.reset();
+        if (feedback) feedback.textContent = window.PortfolioI18n.t("sections.contact.sentFeedback");
+      } catch (_) {
+        const body = `From: ${email}\n\n${message}`;
+        const mailto = `mailto:rennancrpt@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.location.href = mailto;
+        if (feedback) feedback.textContent = window.PortfolioI18n.t("sections.contact.fallbackFeedback");
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
       }
     });
   }
