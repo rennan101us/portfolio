@@ -539,6 +539,50 @@
     fab.setAttribute("title", data.nav.whatsappLabel);
   }
 
+  function openWhatsappModal() {
+    const backdrop = document.getElementById("whatsappModal");
+    if (!backdrop) return;
+    backdrop.classList.add("open");
+    document.body.style.overflow = "hidden";
+    const continueBtn = document.getElementById("whatsappContinueBtn");
+    if (continueBtn) continueBtn.focus();
+  }
+
+  function closeWhatsappModal() {
+    const backdrop = document.getElementById("whatsappModal");
+    if (!backdrop) return;
+    backdrop.classList.remove("open");
+    const projectModal = document.getElementById("projectModal");
+    if (!projectModal || !projectModal.classList.contains("open")) {
+      document.body.style.overflow = "";
+    }
+  }
+
+  function initWhatsappModal() {
+    const trigger = document.getElementById("floatingWhatsapp");
+    const backdrop = document.getElementById("whatsappModal");
+    const cancelBtn = document.getElementById("whatsappCancelBtn");
+    const continueBtn = document.getElementById("whatsappContinueBtn");
+    if (!trigger || !backdrop) return;
+
+    trigger.addEventListener("click", (e) => {
+      e.preventDefault();
+      openWhatsappModal();
+    });
+
+    if (cancelBtn) {
+      cancelBtn.addEventListener("click", closeWhatsappModal);
+    }
+
+    if (continueBtn) {
+      continueBtn.addEventListener("click", closeWhatsappModal);
+    }
+
+    backdrop.addEventListener("click", (e) => {
+      if (e.target === backdrop) closeWhatsappModal();
+    });
+  }
+
   function renderAll(data) {
     renderMetrics(data);
     renderFilterTabs(data);
@@ -560,6 +604,7 @@
     initLanguageDropdown();
     initMobileMenu();
     initContactForm();
+    initWhatsappModal();
 
     const themeBtn = document.getElementById("themeToggleBtn");
     if (themeBtn) {
@@ -581,7 +626,10 @@
     }
 
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeModal();
+      if (e.key === "Escape") {
+        closeModal();
+        closeWhatsappModal();
+      }
     });
   });
 })();

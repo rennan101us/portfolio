@@ -489,6 +489,13 @@ window.PORTFOLIO_LOCALES["en"] = {
       "What is his availability for relocating to Portugal?"
     ]
   },
+  whatsappModal: {
+    title: "Open WhatsApp Web",
+    message:
+      "A new tab will open to WhatsApp Web to start a conversation with Rennan. Would you like to proceed?",
+    continue: "Continue",
+    close: "Close"
+  },
   footer: {
     copyright: "© 2026 Rennan Cavalcante Raffaele."
   }

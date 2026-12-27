@@ -489,6 +489,13 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
       "Qual a disponibilidade para relocalização para Portugal?"
     ]
   },
+  whatsappModal: {
+    title: "Abrir WhatsApp Web",
+    message:
+      "Uma nova aba será aberta para o WhatsApp Web para iniciar conversa com o Rennan. Deseja prosseguir?",
+    continue: "Continuar",
+    close: "Fechar"
+  },
   footer: {
     copyright: "© 2026 Rennan Cavalcante Raffaele."
   }

@@ -1156,6 +1156,11 @@ img {
   padding: 28px;
 }
 
+.modal-panel-compact {
+  max-width: 440px;
+  padding: 24px;
+}
+
 .modal-top {
   display: flex;
   justify-content: space-between;
@@ -1164,6 +1169,45 @@ img {
   padding-bottom: 16px;
   border-bottom: 1px solid var(--border);
   margin-bottom: 20px;
+}
+
+.modal-top-compact {
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+
+.whatsapp-modal-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.whatsapp-modal-icon {
+  width: 20px;
+  height: 20px;
+  color: #25d366;
+  flex-shrink: 0;
+}
+
+.modal-compact-title {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.modal-compact-body {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+  margin-bottom: 22px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
 .modal-close {
@@ -1309,6 +1353,7 @@ img {
   align-items: center;
   justify-content: center;
   gap: 0;
+  appearance: none;
   border-radius: var(--radius-md);
   background: #1f9d55;
   color: #ffffff;
@@ -1318,6 +1363,7 @@ img {
   letter-spacing: -0.01em;
   border: 1px solid rgba(255, 255, 255, 0.16);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  cursor: pointer;
   transition: transform 150ms ease, background 150ms ease, box-shadow 150ms ease, padding 200ms ease;
 }
 
