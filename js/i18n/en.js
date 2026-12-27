@@ -14,7 +14,8 @@ window.PORTFOLIO_LOCALES["en"] = {
     contact: "Contact",
     themeLight: "Switch to light mode",
     themeDark: "Switch to dark mode",
-    whatsappLabel: "Chat on WhatsApp"
+    whatsappLabel: "Send a message on WhatsApp",
+    whatsappCta: "Send a message"
   },
   hero: {
     identityPrefix: "I am a",
@@ -32,7 +33,7 @@ window.PORTFOLIO_LOCALES["en"] = {
   },
   sections: {
     projects: {
-      title: "Selected Projects",
+      title: "Featured Projects",
       filters: {
         all: "All",
         games: "Game Design & VR/AR",
@@ -209,15 +210,28 @@ window.PORTFOLIO_LOCALES["en"] = {
       ]
     },
     {
-      title: "Generative AI & UI/UX Design",
+      title: "Generative AI & AI Engineering",
       skills: [
         { name: "AI Agents & Context Engineering", level: 95 },
-        { name: "Claude Code, OpenAI (Codex, Dots), Antigravity & Cursor", level: 95 },
+        { name: "Custom Agent Skills & Rules", level: 95 },
         { name: "RAG & LLM APIs (Google AI Studio / OpenAI)", level: 92 },
+        { name: "Chatbots & Conversational Assistants", level: 92 },
+        { name: "AI Security & Guardrails", level: 90 },
         { name: "Token Optimization", level: 90 },
+        { name: "Claude Code, OpenAI (Codex, Dots), Antigravity & Cursor", level: 95 }
+      ]
+    },
+    {
+      title: "UI/UX & Product Design",
+      skills: [
         { name: "Figma (UI/UX & Prototyping)", level: 92 },
-        { name: "Adobe Photoshop", level: 90 },
-        { name: "Adobe Illustrator", level: 88 }
+        { name: "Design Thinking", level: 92 },
+        { name: "Usability Heuristics", level: 94 },
+        { name: "Design Best Practices & Visual Systems", level: 92 },
+        { name: "Accessibility (WCAG)", level: 90 },
+        { name: "User Research (UX Research)", level: 92 },
+        { name: "Usability Testing & Validation", level: 92 },
+        { name: "Adobe Photoshop & Adobe Illustrator", level: 89 }
       ]
     }
   ],

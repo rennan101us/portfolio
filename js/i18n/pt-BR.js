@@ -14,7 +14,8 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
     contact: "Contato",
     themeLight: "Alternar para modo claro",
     themeDark: "Alternar para modo escuro",
-    whatsappLabel: "Falar no WhatsApp"
+    whatsappLabel: "Enviar mensagem pelo WhatsApp",
+    whatsappCta: "Enviar mensagem"
   },
   hero: {
     identityPrefix: "Eu sou",
@@ -32,7 +33,7 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
   },
   sections: {
     projects: {
-      title: "Projetos Selecionados",
+      title: "Projetos em Destaque",
       filters: {
         all: "Todos",
         games: "Game Design & VR/AR",
@@ -209,15 +210,28 @@ window.PORTFOLIO_LOCALES["pt-BR"] = {
       ]
     },
     {
-      title: "IA Generativa & Design UI/UX",
+      title: "IA Generativa & AI Engineering",
       skills: [
         { name: "AI Agents & Context Engineering", level: 95 },
-        { name: "Claude Code, OpenAI (Codex, Dots), Antigravity & Cursor", level: 95 },
+        { name: "Criação de Skills & Regras para Agentes", level: 95 },
         { name: "RAG & APIs LLM (Google AI Studio / OpenAI)", level: 92 },
+        { name: "Chatbots & Assistentes Conversacionais", level: 92 },
+        { name: "Segurança em IA & Guardrails", level: 90 },
         { name: "Otimização de Tokens", level: 90 },
+        { name: "Claude Code, OpenAI (Codex, Dots), Antigravity & Cursor", level: 95 }
+      ]
+    },
+    {
+      title: "Design UI/UX & Produto",
+      skills: [
         { name: "Figma (UI/UX & Prototipagem)", level: 92 },
-        { name: "Adobe Photoshop", level: 90 },
-        { name: "Adobe Illustrator", level: 88 }
+        { name: "Design Thinking", level: 92 },
+        { name: "Heurísticas de Usabilidade", level: 94 },
+        { name: "Boas Práticas de Design & Sistemas Visuais", level: 92 },
+        { name: "Acessibilidade (WCAG)", level: 90 },
+        { name: "Pesquisa com Usuários (UX Research)", level: 92 },
+        { name: "Testes de Usabilidade & Validação", level: 92 },
+        { name: "Adobe Photoshop & Adobe Illustrator", level: 89 }
       ]
     }
   ],

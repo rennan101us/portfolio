@@ -751,6 +751,16 @@ img {
   padding: 22px;
 }
 
+.skill-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.skill-card:last-child:nth-child(odd) .skill-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 28px;
+}
+
 .skill-card-title {
   font-size: 1.02rem;
   font-weight: 700;
@@ -1232,21 +1242,26 @@ img {
   right: 22px;
   bottom: 22px;
   z-index: 70;
-  width: 52px;
-  height: 52px;
+  height: 46px;
+  padding: 0 16px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 9px;
   border-radius: var(--radius-md);
-  background: #25d366;
+  background: #1f9d55;
   color: #ffffff;
-  border: 1px solid rgba(0, 0, 0, 0.14);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  border: 1px solid rgba(255, 255, 255, 0.16);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
   transition: transform 150ms ease, background 150ms ease, box-shadow 150ms ease;
 }
 
 .whatsapp-fab:hover {
-  background: #1ebe5b;
+  background: #198748;
   color: #ffffff;
   text-decoration: none;
   transform: translateY(-2px);
@@ -1254,9 +1269,14 @@ img {
 }
 
 .whatsapp-fab-icon {
-  width: 26px;
-  height: 26px;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
   display: block;
+}
+
+.whatsapp-fab-label {
+  white-space: nowrap;
 }
 
 /* Responsive */
@@ -1265,6 +1285,10 @@ img {
   .contact-layout,
   .skills-grid,
   .meta-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card:last-child:nth-child(odd) .skill-list {
     grid-template-columns: 1fr;
   }
 
@@ -1344,10 +1368,11 @@ img {
   }
 
   .whatsapp-fab {
-    right: 16px;
-    bottom: 16px;
-    width: 48px;
-    height: 48px;
+    right: 14px;
+    bottom: 14px;
+    height: 44px;
+    padding: 0 13px;
+    font-size: 0.8rem;
   }
 }
 
