@@ -320,7 +320,7 @@ window.PORTFOLIO_LOCALES["en"] = {
       year: "2022–2024",
       title: "Plataforma Quark",
       categories: ["product", "games"],
-      role: "Game Designer & Gamification Specialist (Contract / Via Verde)",
+      role: "Game Designer & Gamification Specialist (Contract / Independent Contractor)",
       highlight: "50,000+ users · MIT Tech Review LATAM & GovTech Summit 2025",
       summary: "Corporate and educational gamification platform focused on soft-skills development for youth, built by Startup Happen.",
       stack: ["Figma", "UI/UX Design", "Gamification", "Interactive Prototyping"],
